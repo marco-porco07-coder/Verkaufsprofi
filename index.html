@@ -1,0 +1,596 @@
+<!doctype html><html lang="de"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style><title>Verkaufs-Denkhappen</title>
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" type="image/png" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="Verkaufsprofi">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="claude:search" content="Lern-App für Autoverkäufer bei Cupra und SEAT. Vier Meisterpfade (Produktmeister, Beratungsprofi, Abschlussstark, Kundenliebling) mit Quiz, Kundensituationen und Meisterprüfung. Dunkles Handy-Design mit Serie, XP, Level und Sternen, ähnlich wie Duolingo.">
+</head><body>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#070b14;--card:#0f1a2e;--card2:#16233b;--line:#2a3a57;--tx:#eef3fb;--mu:#9aa9c2;--ac:#fbbf24;--ok:#143f31;--okl:#6ee7b7;--bad:#4a1b23;--badl:#fca5a5;--bl:#7cc4ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef3fb;--card:#fff;--card2:#e6edf8;--line:#c5d1e6;--tx:#0e1a2e;--mu:#52627d;--ok:#d5f5e6;--okl:#0b7a50;--bad:#fde0e3;--badl:#b4232f;--bl:#0b63b8}}
+:root[data-theme="light"]{--bg:#eef3fb;--card:#fff;--card2:#e6edf8;--line:#c5d1e6;--tx:#0e1a2e;--mu:#52627d;--ok:#d5f5e6;--okl:#0b7a50;--bad:#fde0e3;--badl:#b4232f;--bl:#0b63b8}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}html,body{height:auto;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:18px 16px 110px;max-width:560px;margin:0 auto;line-height:1.4}
+h1{font-size:34px;margin:14px 0 4px;letter-spacing:-1px}h2{font-size:22px;margin:0 0 8px}
+.mu{color:var(--mu)}.card{background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:24px;padding:18px;margin:14px 0}
+.row{display:flex;gap:10px}.st{flex:1;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:12px;font-size:12px;color:var(--mu)}.st b{display:block;font-size:24px;color:var(--tx)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;background:linear-gradient(90deg,#7c5cff,#38bdf8);border-radius:9px}.bar.g i{background:linear-gradient(90deg,#f59e0b,#fbbf24)}
+.btn{display:block;width:100%;border:0;border-radius:999px;padding:16px;font-size:18px;font-weight:700;background:linear-gradient(#fcc230,#f2a900);color:#1b1300;margin-top:14px;cursor:pointer}
+.btn.s{background:var(--card2);color:var(--tx);border:1px solid var(--line);font-size:15px;padding:12px}
+.tp{display:flex;gap:14px;align-items:center;cursor:pointer}.ic{font-size:30px;width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#f59e0b,#ea580c);display:grid;place-items:center;flex:none}
+.tp div:last-child{flex:1}.stars{color:var(--ac);letter-spacing:2px;font-size:14px}
+.chip{display:inline-block;background:rgba(56,140,230,.2);color:var(--bl);border-radius:99px;padding:6px 12px;font-weight:700;font-size:14px}
+.spl{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;transition:opacity .5s;cursor:pointer}.spl.out{opacity:0;pointer-events:none}.spl{background:radial-gradient(circle at 50% 35%,#1b2a47,#070b14 70%)!important;color:#eef3fb}.spl .mu{color:#9aa9c2}.spl .wh{width:170px;height:170px;animation:spin 1.4s cubic-bezier(.3,1.4,.5,1) both}.spl .spk{transform-origin:372px 122px;animation:tw 1.6s ease-in-out infinite}.spl h1{font-size:38px}.pf4{display:flex;gap:10px;margin-top:22px}.pf4 span{background:rgba(255,255,255,.06);border:1px solid #2a3a57;border-radius:16px;padding:10px 8px;font-size:12px;color:#9aa9c2;min-width:66px;line-height:1.6;opacity:0;animation:up .5s ease forwards}.pf4 span:nth-child(1){animation-delay:.35s}.pf4 span:nth-child(2){animation-delay:.5s}.pf4 span:nth-child(3){animation-delay:.65s}.pf4 span:nth-child(4){animation-delay:.8s}.ld{width:180px;height:5px;border-radius:9px;background:#2a3a57;margin-top:26px;overflow:hidden}.ld i{display:block;height:100%;width:0;background:linear-gradient(90deg,#fbbf24,#ea580c);animation:ld 1.9s ease forwards}@keyframes spin{from{transform:rotate(-120deg) scale(.6);opacity:0}to{transform:none;opacity:1}}@keyframes tw{50%{opacity:.35}}@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}@keyframes ld{to{width:100%}}@media (prefers-reduced-motion:reduce){.spl *{animation:none!important;opacity:1!important}.ld i{width:100%}}.spl h1{margin:18px 0 4px}
+.qh{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.qi{width:72px;height:54px;flex:none;fill:none;stroke:var(--bl);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.qi .f{fill:var(--ac);stroke:none}.qi .s{fill:var(--bl);stroke:none}.qi .a{stroke:var(--ac)}.qi .w{fill:var(--card)}.qi text{fill:var(--ac);stroke:none;font:800 16px sans-serif}
+.o{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:20px;padding:16px;font-size:17px;margin:10px 0;cursor:pointer}
+.o.ok,.p.ok{background:var(--ok);border-color:var(--okl)}.o.no,.p.no{background:var(--bad);border-color:var(--badl)}
+.ctx{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:10px}.p{background:var(--card);border:1px solid var(--line);color:var(--tx);border-radius:16px;padding:12px;font-size:15px;cursor:pointer;min-height:56px}.p.sel{border-color:var(--ac);background:var(--card2)}.p.done{opacity:.9;pointer-events:none}
+.fb{border-radius:24px;padding:18px;margin:14px 0}.fb.ok{background:var(--ok)}.fb.no{background:var(--bad)}.fb h2{margin-bottom:6px}.fb.ok h2{color:var(--okl)}.fb.no h2{color:var(--badl)}
+.top{display:flex;align-items:center;gap:12px}.x{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:20px;cursor:pointer}
+nav{position:fixed;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));max-width:536px;margin:0 auto;display:flex;background:var(--card);border:1px solid var(--line);border-radius:30px;padding:6px;z-index:5}
+nav button{flex:1;border:0;background:none;color:var(--mu);font-size:13px;padding:10px;border-radius:24px;cursor:pointer}nav button.on{background:var(--card2);color:var(--bl);font-weight:700}
+.back{background:none;border:0;color:var(--bl);font-size:17px;font-weight:600;padding:6px 0;cursor:pointer}
+.md{position:fixed;inset:0;background:rgba(0,0,0,.6);display:flex;align-items:center;padding:16px;z-index:9;padding-top:calc(16px + env(safe-area-inset-top,0px))}.md .card{max-height:85vh;overflow:auto;margin:0 auto;width:100%;max-width:520px}
+li{margin:10px 0}.hint{font-size:13px;color:var(--mu)}
+</style>
+</head>
+<body>
+<div class="spl" id="spl"><svg class="wh" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#ea580c"/></linearGradient></defs><circle cx="256" cy="236" r="150" fill="none" stroke="url(#sg)" stroke-width="34"/><circle cx="256" cy="244" r="48" fill="url(#sg)"/><path d="M214 250 L112 262 M298 250 L400 262" stroke="url(#sg)" stroke-width="34" stroke-linecap="round"/><path d="M256 284 L256 384" stroke="#f59e0b" stroke-width="34" stroke-linecap="round"/><path class="spk" d="M372 92 l14 30 30 14 -30 14 -14 30 -14 -30 -30 -14 30 -14z" fill="#fde68a"/></svg><h1>Verkaufsprofi</h1><div class="mu">Cupra &amp; SEAT · Lernen wie die Besten</div><div class="pf4"><span>🏆<br>Produkt</span><span>🎯<br>Beratung</span><span>🤝<br>Abschluss</span><span>❤️<br>Kunde</span></div><div class="ld"><i></i></div></div>
+<div id="app"></div>
+<nav><button id="n1" class="on">🏠<br>Start</button><button id="n2">❓<br>Hilfe</button><button id="n3">☀️<br>Hell</button></nav>
+<script>
+const T=[
+{id:'m',n:'Modelle & Garantie',i:'🚗',q:[
+{l:'Modellwissen',q:'Was bedeutet „VZ“ bei Cupra?',o:['Veloz: sportliche Topvariante','Verbrauchs-Zertifikat','Vollzeit-Zusatzpaket'],e:'VZ steht für „Veloz“ und kennzeichnet bei Cupra die sportlichste Ausführung.'},
+{l:'Paare finden',q:'Ordne Cupra-Modell und Fahrzeugart zu.',p:[['Cupra Born','Elektro-Kompaktwagen'],['Cupra Raval','Elektro-Kleinwagen'],['Cupra Formentor','SUV-Coupé'],['Cupra Terramar','Kompakt-SUV']]},
+{l:'Paare finden',q:'Ordne zu: SEAT und Cupra im Vergleich.',p:[['SEAT Ibiza','Kleinwagen'],['SEAT Arona','Kompakt-SUV'],['Cupra Tavascan','Elektro-SUV'],['Cupra Leon','Kompaktklasse']]},
+{l:'Was passt nicht?',q:'Was passt nicht? Rein elektrische Modelle:',o:['Cupra Formentor','Cupra Born','Cupra Tavascan','Cupra Raval'],e:'Den Formentor gibt es als Benziner, Diesel und Plug-in-Hybrid. Born, Tavascan und Raval fahren rein elektrisch.'},
+{l:'Ausstattung',q:'Welche Ausstattungen führt die Formentor-Preisliste (Stand 08/2026)?',o:['VZ, VZ Extreme, VZ Custom by ABT','Basis, Plus, Premium','Style, FR, Xcellence'],e:'Den Formentor gibt es laut Preisliste nur als VZ, VZ Extreme und VZ Custom by ABT.'},
+{l:'Garantie',q:'Wie lange gilt die Cupra-Neuwagengarantie?',o:['5 Jahre oder max. 150.000 km','2 Jahre ohne Limit, dann Schluss','10 Jahre oder 200.000 km'],e:'Mindestens 2 Jahre ohne Kilometerlimit, dann bis 5 Jahre oder 150.000 km, je nachdem, was zuerst eintritt.'},
+{l:'Garantie',q:'Welche Garantie gibt es auf die Hochvoltbatterie?',o:['8 Jahre oder max. 160.000 km, mit 70 % Akkuleistung','3 Jahre ohne Bedingungen','5 Jahre mit 100 % Akkuleistung'],e:'8 Jahre oder 160.000 km, mit gestaffelter Mindest-Akkuleistung von 70 %.'},
+{l:'Digital',q:'Wie lange sind die erweiterten CUPRA-CONNECT-Dienste kostenlos?',o:['10 Jahre','1 Jahr','3 Jahre'],e:'Für Neubestellungen ab 16.07.2025 stehen die erweiterten Dienste 10 Jahre kostenfrei zur Verfügung, beginnend mit der Fahrzeuggarantie.'}]},
+{id:'a',n:'Motoren & Verbrauch',i:'⚙️',q:[
+{l:'Antriebe',q:'Was bedeutet „e-HYBRID“ bei Cupra?',o:['Plug-in-Hybrid: an der Steckdose ladbar','Mild-Hybrid ohne Stecker','Rein elektrisch'],e:'e-HYBRID heißt Plug-in-Hybrid: Benziner plus E-Motor mit Akku zum Laden am Netz.'},
+{l:'Antriebe',q:'Was bedeutet „eTSI“?',o:['Benziner mit Mild-Hybrid','Plug-in-Hybrid','Diesel mit Turbo'],e:'eTSI ist ein Turbo-Benziner mit Mild-Hybrid-System. Man kann ihn nicht an der Steckdose laden.'},
+{l:'Rechnen',q:'Wie viel PS hat der Formentor 1.5 TSI mit 110 kW?',o:['150 PS','110 PS','204 PS'],e:'1 kW sind etwa 1,36 PS. 110 kW sind rund 150 PS.'},
+{l:'Paare finden',q:'Ordne Formentor-Motor und Leistung zu.',p:[['1.5 TSI','110 kW / 150 PS'],['2.0 TSI (VZ)','195 kW / 265 PS'],['2.0 TSI 4Drive (VZ)','245 kW / 333 PS'],['1.5 e-HYBRID (VZ)','200 kW / 272 PS']]},
+{l:'Plug-in-Hybrid',q:'Wie groß ist die Netto-Batterie des Formentor e-HYBRID?',o:['19,7 kWh','58 kWh','8,0 kWh'],e:'Brutto sind es 25,8 kWh, nutzbar (netto) 19,7 kWh.'},
+{l:'Plug-in-Hybrid',q:'Wie weit fährt der Formentor e-HYBRID laut WLTP rein elektrisch?',o:['ca. 115–125 km','ca. 50 km','ca. 300 km'],e:'Laut Preisliste 117–126 km (204 PS) bzw. 114–117 km (272 PS). Im Winter und auf der Autobahn weniger.'},
+{l:'Verbrauch',q:'Was verbraucht der Formentor e-HYBRID (gewichtet) laut Preisliste?',o:['ca. 1,4–1,7 l und 13–14 kWh/100 km','ca. 6 l/100 km','ca. 20 kWh/100 km'],e:'Der gewichtete Wert setzt Strom und Benzin zusammen. Bei leerer Batterie sind es etwa 5,3–5,7 l/100 km.'},
+{l:'Paare finden',q:'Ordne SEAT-Motor und Leistung zu.',p:[['Ibiza 1.0 MPI','59 kW / 80 PS'],['Ibiza 1.0 TSI (klein)','70 kW / 95 PS'],['Arona 1.0 TSI (stark)','85 kW / 116 PS'],['Arona 1.5 TSI','110 kW / 150 PS']]},
+{l:'Verbrauch',q:'Was verbraucht der SEAT Ibiza 1.0 TSI mit 70 kW laut Preisliste?',o:['5,0–5,4 l/100 km','8,0–9,0 l/100 km','3,0 l/100 km'],e:'Die Preisliste (Stand 07/2026) nennt 5,0–5,4 l/100 km kombiniert.'},
+{l:'Modellwissen',q:'Was leistet der Terramar 1.5 e-HYBRID in der VZ-Ausführung?',o:['200 kW (272 PS)','110 kW (150 PS)','85 kW (116 PS)'],e:'Die Systemleistung beträgt 200 kW (272 PS). Der gewichtete Verbrauch liegt bei etwa 1,7 l/100 km.'}]},
+{id:'e',n:'Elektro & Laden',i:'⚡',q:[
+{l:'Elektro',q:'In welcher Einheit wird die Ladeleistung angegeben?',o:['kW','kWh','l/100 km'],e:'kW ist die Leistung (wie schnell). kWh ist die Energiemenge (wie viel in den Akku passt).'},
+{l:'Elektro',q:'Wie viel kann der Cupra Born mit 79 kWh netto maximal per DC laden?',o:['183 kW','105 kW','350 kW'],e:'Der Born mit großem Akku lädt mit bis zu 183 kW DC und 11 kW AC. Von 10 auf 80 % dauert es etwa 29 Minuten.'},
+{l:'Elektro',q:'Was lädt der Born 140 kW mit 58-kWh-Batterie maximal per DC?',o:['105 kW','183 kW','50 kW'],e:'Mit 58 kWh netto sind es bis zu 105 kW DC. Von 10 auf 80 % dauert es etwa 26 Minuten.'},
+{l:'Elektro',q:'Wie lange lädt der Born (58 kWh) an einer 11-kW-Wallbox von 0 auf 100 %?',o:['ca. 6,5 Stunden','ca. 26 Minuten','ca. 20 Stunden'],e:'AC mit 11 kW dauert etwa 6,5 Stunden. Schnellladen (DC) geht deutlich schneller.'},
+{l:'Elektro',q:'Was gibt Cupra beim Born 58 kWh als kombinierten Stromverbrauch an?',o:['ab 14,2 kWh/100 km','ab 40 kWh/100 km','ab 5 l/100 km'],e:'Elektroautos nennen den Verbrauch in kWh pro 100 km. Beim Born liegt er im Bereich 14–17.'},
+{l:'Paare finden',q:'Ordne die Tavascan-Variante zu.',p:[['Tavascan 140 kW','190 PS, 58 kWh netto'],['Tavascan Endurance','286 PS, 77 kWh netto'],['Tavascan VZ','340 PS, Allrad 4Drive']]},
+{l:'Paare finden',q:'Ordne Raval-Variante und Wert zu.',p:[['Raval Endurance','155 kW (211 PS)'],['Raval VZ','166 kW (226 PS)'],['Raval 52 kWh','DC bis 105 kW'],['Raval Plus 37 kWh (135 PS)','DC bis 88 kW']]},
+{l:'Plug-in-Hybrid',q:'Kann der Formentor e-HYBRID an der Schnellladesäule laden?',o:['Ja, per DC mit bis zu 50 kW (10–80 % in ca. 26 min)','Nein, nur an der Wallbox','Nur mit Adapter'],e:'Laut Preisliste lädt er per DC mit 50 kW. Per AC an 11 kW dauert 0–100 % etwa 2,5 Stunden.'},
+{l:'Kunde fragt',c:'„Im Prospekt steht „bis zu“ 440 km Reichweite. Stimmt das?“',q:'Was antwortest du?',o:['Das ist der Laborwert (WLTP). Im Alltag hängt es von Temperatur und Fahrstil ab.','Das schaffen Sie immer.','Das ist nur Werbung.'],e:'Ehrlich bleiben: WLTP ist ein Normwert. Kälte, Autobahn und Tempo senken die Reichweite.'}]},
+{id:'w',n:'Wo wird gebaut?',i:'🏭',q:[
+{l:'Paare finden',q:'Ordne Modell und Werk zu.',p:[['Cupra Born','Zwickau (Deutschland)'],['Cupra Terramar','Györ (Ungarn)'],['Cupra Tavascan','Anhui (China)'],['Cupra Raval','Martorell (Spanien)']]},
+{l:'Werke',q:'Wo wird der Cupra Formentor gebaut?',o:['Martorell bei Barcelona (Spanien)','Zwickau (Sachsen)','Györ (Ungarn)'],e:'Formentor und Leon entstehen im Stammwerk Martorell. Dort wurde auch der millionste Cupra gebaut.'},
+{l:'Werke',q:'Welches Cupra-Modell wird in China gebaut?',o:['Cupra Tavascan','Cupra Born','Cupra Terramar'],e:'Der Tavascan wird im VW-Werk Anhui in China gebaut und per Schiff nach Europa geliefert.'},
+{l:'Werke',q:'Wo entsteht der Cupra Born?',o:['Zwickau in Sachsen','Martorell','Anhui'],e:'Der Born wird im VW-Werk Zwickau gebaut, zusammen mit den ID.-Modellen von Volkswagen.'},
+{l:'Werke',q:'In welchem Werk wird der Terramar gebaut?',o:['Im Audi-Werk Györ (Ungarn)','In Martorell (Spanien)','In Zwickau (Deutschland)'],e:'Der Terramar entsteht im ungarischen Audi-Werk Györ. Es war das erste Audi-Werk, das ein Modell einer Schwestermarke baute.'},
+{l:'Was passt nicht?',q:'Was passt nicht? Gebaut in Martorell (Spanien):',o:['Cupra Terramar','Cupra Formentor','Cupra Leon','Cupra Raval'],e:'Der Terramar kommt aus Györ in Ungarn. Formentor, Leon und Raval kommen aus Martorell.'},
+{l:'Werke',q:'Wo werden SEAT Ibiza und SEAT Arona gebaut?',o:['Martorell (Spanien)','Györ (Ungarn)','Anhui (China)'],e:'Beide SEAT-Modelle kommen aus dem Stammwerk Martorell bei Barcelona.'},
+{l:'Kunde fragt',c:'„Der Tavascan kommt doch aus China. Ist da die Qualität schlechter?“',q:'Wie reagierst du?',o:['Sachlich bleiben: ja, Werk Anhui. Es gelten dieselbe Garantie und dieselben Standards wie bei jedem Cupra.','Das stimmt nicht, er kommt aus Spanien.','Dazu kann ich nichts sagen.'],e:'Ehrlich antworten, nichts verschweigen und mit Fakten überzeugen: 5 Jahre Garantie bis 150.000 km und 8 Jahre auf die Batterie.'}]},
+{id:'v',n:'Verkaufsablauf',i:'🤝',q:[
+{l:'Ablauf',q:'Was ist die richtige Reihenfolge am Anfang?',o:['Begrüßen, dann Bedarf klären, dann Fahrzeug zeigen','Preis nennen, dann Fahrzeug zeigen','Vertrag vorlegen, dann Fragen stellen'],e:'Erst Vertrauen aufbauen und den Bedarf verstehen. Erst dann das passende Fahrzeug zeigen.'},
+{l:'Paare finden',q:'Ordne Phase und Ziel zu.',p:[['Begrüßung','Vertrauen aufbauen'],['Bedarfsanalyse','Wünsche und Budget klären'],['Probefahrt','Fahrzeug erlebbar machen'],['Abschluss','Vertrag unterschreiben']]},
+{l:'Ablauf',q:'Welche Fragen eignen sich für die Bedarfsanalyse?',o:['Offene Fragen: „Wofür nutzen Sie das Auto?“','Nur Ja/Nein-Fragen','Gar keine, der Kunde weiß es ja'],e:'Offene Fragen bringen den Kunden zum Erzählen. So erfährst du Wünsche, Fahrstrecken und Budget.'},
+{l:'Was passt nicht?',q:'Was gehört nicht zur Bedarfsanalyse?',o:['Sofort Rabatt anbieten','Nach Fahrstrecken fragen','Nach Budget fragen','Nach Platzbedarf fragen'],e:'Rabatt kommt erst später, wenn der Kunde das passende Auto gefunden hat.'},
+{l:'Ablauf',q:'Was prüfst du vor der Unterschrift mit dem Kunden?',o:['Daten, Ausstattung, Preis, Lieferzeit, Zahlungsart','Nur den Preis','Nur die Farbe'],e:'Alles Wichtige noch einmal laut durchgehen. So gibt es später keine Überraschungen.'}]},
+{id:'k',n:'Kundengespräch',i:'💬',q:[
+{l:'Einfacher Kunde',c:'„Ich suche einen Familienwagen.“',q:'Deine beste Reaktion?',o:['Offene Frage: „Wie viele Personen und welche Strecken fahren Sie?“','Sofort das teuerste Modell zeigen','Den Preis nennen'],e:'Auch bei freundlichen Kunden zuerst fragen und zuhören.'},
+{l:'Einfacher Kunde',c:'„Was würde das im Monat kosten?“',q:'Was machst du zuerst?',o:['Anzahlung, Laufzeit und Kilometer klären, dann die Rate nennen','Irgendeine Rate nennen','Auf die Preisliste verweisen'],e:'Eine Rate ist nur mit Laufzeit, Anzahlung und Laufleistung seriös.'},
+{l:'Schwieriger Kunde',c:'„Beim anderen Händler ist es 2.000 € günstiger!“',q:'Wie reagierst du?',o:['Nachfragen: gleiche Ausstattung, Überführung, Lieferzeit? Dann den Mehrwert zeigen','Sofort 2.000 € Rabatt geben','Sagen: „Dann kaufen Sie dort.“'],e:'Erst Vergleichbarkeit klären. Nicht sofort im Preis nachgeben.'},
+{l:'Schwieriger Kunde',c:'„Ich muss noch darüber nachdenken.“',q:'Was ist am besten?',o:['Freundlich fragen: „Was genau ist noch offen?“','Unter Druck setzen','Den Kunden gehen lassen'],e:'Meist steckt ein unausgesprochener Einwand dahinter. Frag danach.'},
+{l:'Schwieriger Kunde',c:'„Elektroauto? Reichweite zu klein und keine Ladesäulen!“',q:'Was machst du?',o:['Fragen: „Wie viele Kilometer fahren Sie täglich? Können Sie zu Hause laden?“','Den Einwand abtun','Zum Diesel raten'],e:'Mit den echten Alltagswerten des Kunden lässt sich der Einwand meist entkräften.'},
+{l:'Schwieriger Kunde',c:'„Die Lieferzeit ist unverschämt lang!“',q:'Beste Reaktion?',o:['Verständnis zeigen, ehrlich informieren und Alternativen anbieten','Das Problem kleinreden','Die Schuld auf den Hersteller schieben'],e:'Ärger ernst nehmen, ehrlich bleiben, eine Lösung anbieten (z. B. Lagerfahrzeug).'}]}
+];
+const M=(q,a,b,c,e,l)=>({l:l||'Wissen',q,o:[a,b,c],e});
+const TF=(s,v,e,l)=>({l:l||'Richtig oder falsch?',q:'Stimmt die Aussage?',c:s,tf:v,e});
+const F=(q,a,l)=>({l:l||'Blitzkarte',q,fl:1,a});
+const add=(id,a)=>T.find(t=>t.id==id).q.push(...a);
+add('m',[
+M('Wie groß ist der Kofferraum des Formentor (ohne Hybrid)?','450 l','345 l','600 l','450 l. Beim e-HYBRID sind es nur 345 l, weil dort der Akku sitzt.'),
+M('Welche Leistungen gibt es beim Born nach dem Facelift?','140 kW (190 PS), 170 kW (231 PS), VZ 240 kW (326 PS)','100, 150 und 200 kW','110, 150 und 245 kW','Der Born startet mit 140 kW und 58 kWh, dann 170 kW mit 79 kWh. Der VZ hat 240 kW.'),
+M('Welche Raval-Varianten haben die 52-kWh-Batterie?','Endurance 155 kW und VZ 166 kW','Der Raval Plus mit 99 kW','Nur der VZ','Der Raval Plus (99 kW, 135 PS) hat die kleine 37-kWh-Batterie. Endurance und VZ haben 52 kWh netto.'),
+TF('Die erweiterten CUPRA-CONNECT-Dienste sind nur 1 Jahr kostenlos.',false,'Sie sind 10 Jahre kostenlos (für Neubestellungen ab 16.07.2025).'),
+TF('Der Tavascan 140 kW hat Heckantrieb und 58 kWh netto.',true,'Der Tavascan 140 kW ist die neue Basis. Endurance (210 kW) und VZ (250 kW) haben 77 kWh.'),
+TF('Der Cupra Leon ist ein reiner Elektro-Kompaktwagen.',false,'Der Leon fährt mit Benzin, Mild-Hybrid, Diesel oder als Plug-in-Hybrid. Rein elektrisch ist der Born.'),
+M('Welche Sportlinie gibt es bei SEAT Ibiza und Arona?','FR','VZ','GTI','FR ist die sportliche Linie bei SEAT. VZ gibt es nur bei Cupra.'),
+M('Wie viele Formentor-Varianten nennt die Preisliste?','VZ, VZ Extreme, VZ Custom by ABT','Basis, VZ, VZ5','Nur VZ','Die Preisliste (08/2026) führt nur diese drei Ausstattungen.'),
+F('Nenne Garantie und Batteriegarantie bei Cupra.','Fahrzeug: 5 Jahre oder 150.000 km. Hochvoltbatterie: 8 Jahre oder 160.000 km mit mindestens 70 % Akkuleistung.'),
+F('Nenne alle Cupra-Modelle, die du im Verkauf hast.','Born, Raval (Elektro), Tavascan (Elektro), Formentor, Leon, Leon Sportstourer, Terramar (Verbrenner/Hybrid).')]);
+add('a',[
+M('Welche Leistung hat der Formentor 1.5 e-HYBRID in der Basis?','150 kW (204 PS)','200 kW (272 PS)','110 kW (150 PS)','Basis 150 kW, im VZ 200 kW. Der Verbrenner leistet 110 bzw. 130 kW, dazu kommt ein 85-kW-E-Motor.'),
+M('Welche Formentor-Motoren haben 4Drive (Allrad)?','2.0 TSI mit 150 kW und mit 245 kW','1.5 TSI und 1.5 eTSI','Alle Motoren','Der 2.0 TSI mit 195 kW hat Frontantrieb.'),
+M('Wie schnell beschleunigt der Formentor 2.0 TSI 245 kW auf 100 km/h?','4,8 s','6,5 s','9,0 s','4,8 s. Der 195-kW-Motor braucht 6,5 s, der 1.5 TSI 9,0 s.'),
+M('Welche Höchstgeschwindigkeit hat der Formentor 1.5 TSI?','205 km/h','250 km/h','180 km/h','205 km/h. Der 245-kW-Motor schafft 250, als VZ Extreme sogar 265 km/h.'),
+M('Wie groß ist der Tank des Formentor e-HYBRID?','ca. 40 l','ca. 50 l','ca. 55 l','e-HYBRID 40 l, die meisten anderen 50 l, 4Drive 55 l.'),
+M('Wie viel darf der Formentor e-HYBRID gebremst ziehen?','1.700 kg','750 kg','2.500 kg','1.700 kg gebremst bei 12 % Steigung. Ungebremst sind es 750 kg.'),
+M('Welcher Ibiza-Motor ist ein Sauger ohne Turbo?','1.0 MPI (59 kW)','1.0 TSI (70 kW)','1.5 TSI (110 kW)','MPI ist ein Saugmotor. TSI bedeutet Turbo mit Direkteinspritzung.'),
+M('Was verbraucht der SEAT Arona 1.5 TSI (110 kW) laut Preisliste?','5,6–5,9 l/100 km','8–9 l/100 km','4,0 l/100 km','Die Preisliste (07/2026) nennt 5,6–5,9 l/100 km kombiniert.'),
+M('Wie viel Kofferraum hat der Leon e-HYBRID?','270 l','380 l','450 l','Der normale Leon hat 380 l. Beim e-HYBRID ist der Akku im Weg.'),
+TF('Einen eTSI kann man an der Steckdose laden.',false,'Der eTSI ist ein Mild-Hybrid. Nur der e-HYBRID hat einen Stecker.'),
+TF('Der Formentor 1.5 TSI hat ein 6-Gang-Schaltgetriebe.',true,'Ja, der 1.5 TSI ist der einzige Formentor mit Schaltgetriebe. Alle anderen haben DSG.'),
+TF('Der Formentor 2.0 TDI (Diesel) leistet 110 kW (150 PS).',true,'Ja, mit 360 Nm Drehmoment und etwa 5,1–5,4 l/100 km.'),
+TF('Der gewichtete Verbrauch des e-HYBRID gilt auch, wenn man nie lädt.',false,'Der Wert setzt regelmäßiges Laden voraus. Ohne Laden sind es etwa 5,3–5,7 l/100 km.'),
+F('Nenne die Antriebsarten bei Cupra mit je einem Beispiel.','Benziner (1.5 TSI), Mild-Hybrid (eTSI), Plug-in-Hybrid (e-HYBRID), Diesel (2.0 TDI), Elektro (Born, Tavascan, Raval).')]);
+add('e',[
+M('Welche Leistung hat der Born VZ?','240 kW (326 PS)','170 kW (231 PS)','150 kW (204 PS)','Der VZ hat 240 kW und 79 kWh netto, er lädt mit bis zu 183 kW.'),
+M('Welche Tavascan-Variante hat die größte WLTP-Reichweite?','Endurance (Heckantrieb, bis 557 km)','VZ (Allrad, bis 527 km)','Der 140 kW (bis 441 km)','Die Endurance fährt am weitesten. Der VZ ist stärker, aber durstiger.'),
+M('Was lädt der Raval mit 52 kWh maximal per DC?','ca. 105 kW (10–80 % in ca. 24 min)','ca. 50 kW','ca. 183 kW','Mit 37 kWh sind es bis zu 88 kW.'),
+M('Was bedeutet „V2L“?','Das Auto gibt Strom an Geräte ab (Vehicle-to-Load)','Volt-zu-Leistung','Vollladung in 2 Stunden','Mit V2L kann man z. B. einen Laptop oder eine Kaffeemaschine am Auto betreiben.'),
+M('Was ist die „Netto-Batteriekapazität“?','Der nutzbare Teil der Batterie','Die gesamte Batterie inkl. Reserve','Das Batteriegewicht','Brutto ist alles, netto der nutzbare Teil. Beim Born 58 kWh sind es 61 brutto und 58 netto.'),
+M('Welche Reichweite hat der Born mit 58 kWh nach WLTP etwa?','ca. 410–480 km','ca. 200 km','ca. 700 km','Der Wert hängt von Ausstattung und Rädern ab.'),
+M('Wie lange lädt der Born VZ von 10 auf 80 % an der Schnellladesäule?','ca. 29 Minuten','ca. 8 Stunden','ca. 2 Minuten','Mit bis zu 183 kW. An der 11-kW-Wallbox braucht 0–100 % rund 8,5 Stunden.'),
+TF('Im Winter verbraucht ein Elektroauto meist mehr Strom.',true,'Heizung und kalte Batterie kosten Reichweite. Eine Wärmepumpe hilft.'),
+TF('Der Raval Plus mit 37-kWh-Batterie lädt per DC mit bis zu 88 kW.',true,'Laut Preisliste dauert 10–80 % etwa 23 Minuten. Endurance und VZ laden mit 105 kW.'),
+TF('Die Schnellladung (DC) läuft über einen CCS-Stecker.',true,'CCS (Combined Charging System) kann Wechselstrom (AC) und Gleichstrom (DC) laden.'),
+F('Erkläre dem Kunden den Unterschied zwischen kW und kWh.','kW ist die Leistung (wie schnell). kWh ist die Energiemenge (wie viel in den Akku passt). Beispiel: Tank = kWh, Zapfsäulen-Tempo = kW.')]);
+T.push({id:'x',n:'Ausstattung erklären',i:'🛠️',q:[
+M('Welche Felgen hat der Formentor VZ serienmäßig?','18" „Tempest“','19" „Sandstorm“','17" Stahlfelgen','VZ: 18". Der VZ Extreme hat 19" „Sandstorm Black/Copper“.','Ausstattung'),
+M('Was hat der Formentor VZ Extreme zusätzlich zum VZ?','HD-Matrix-LED, Intelligent Drive Paket, Navi und Sennheiser','Panoramadach und Standheizung','Nur andere Felgen','Dazu kommen CUP-Schalensitze, Dark-Chrome-Dekor und eine Brembo- bzw. Akebono-Bremsanlage.','Ausstattung'),
+M('Welche Bremse hat der Formentor VZ Extreme 245 kW?','Akebono (vorne und hinten)','Brembo (nur vorne)','Normale Serienbremse','Brembo gibt es beim 195-kW-Motor und beim e-HYBRID. Akebono nur beim 245-kW-Motor.','Ausstattung'),
+M('Was ist beim VZ Extreme 245 kW anders bei der Höchstgeschwindigkeit?','Keine Abriegelung: 265 km/h','Abgeriegelt auf 200 km/h','Genau wie der VZ (250 km/h)','Der VZ Extreme mit 245 kW hat keine elektronische Abriegelung. Der VZ bleibt bei 250 km/h.','Ausstattung'),
+M('Was enthält das „Intelligent Drive Paket“?','Fahrassistenz-Paket XL, Parklenkassistent, PreCrash Assist, Top View Kamera','Panoramadach und Sitzheizung','Sennheiser-Sound','Im VZ Extreme ist es serienmäßig. Im VZ kostet es 1.155 €.','Ausstattung'),
+M('Was bringt der „Travel Assist“?','Hält Abstand und Spur (teilautomatisiertes Fahren)','Plant Reisen im Navi','Warnt vor Staus im Radio','Er steckt im Fahrassistenz-Paket XL und kombiniert ACC mit Spurhaltung.','Ausstattung'),
+M('Was ist „Kessy Advanced“?','Schlüsselloses Öffnen und Schließen','Eine Rückfahrkamera','Ein Parkassistent','Kessy gehört zum Edge Paket (1.190 €) im VZ.','Ausstattung'),
+M('Was kostet das Skyline Paket (Panoramadach) im Formentor?','1.190 €','500 €','2.350 €','Laut Preisliste (08/2026) 1.190 €. Es ist nur zusammen mit dem Edge Paket (WB1/WB2) bestellbar.','Ausstattung'),
+M('Für welchen Formentor ist die Standheizung bestellbar?','Nur für den 2.0 TSI 4Drive','Für alle','Nur für den e-HYBRID','Bei den anderen Motoren gibt es sie nicht.','Ausstattung'),
+M('Welches Ladekabel ist beim Formentor e-HYBRID serienmäßig?','Mode 2 für die Haushaltssteckdose','Mode 3 Typ 2 (Wallbox)','Kein Ladekabel','Das Mode-3-Kabel (16 A) kostet 260 € extra.','Ausstattung'),
+M('Wie groß ist das Infotainment-Display im Formentor?','12,9 Zoll','8,25 Zoll','15 Zoll','Dazu kommt das Virtual Cockpit mit 10,25 Zoll hinter dem Lenkrad.','Ausstattung'),
+M('Was sind „CUPRA Drive Profile“?','Fahrprofile, die Lenkung, Gas, Fahrwerk und Schaltung verändern','Gespeicherte Sitzpositionen','Verbrauchsstatistiken','Das Fahrwerk (DCC) reagiert nur mit der optionalen adaptiven Fahrwerksregelung.','Ausstattung'),
+M('Was bietet die Variante „VZ Custom by ABT“?','ABT-Teile: Front- und Hecksplitter, Dachspoiler, 19" Custom Sport Black Matt','Allradantrieb serienmäßig','Mehr Leistung','Es ist eine optische Ausstattung. Zusätzlich gibt es ABT-Fußmatten und ABT-Logo.','Ausstattung'),
+M('Was kostet die Anhängerkupplung (schwenkbar) beim Formentor?','1.020 €','280 €','2.350 €','Die Vorbereitung kostet 280 €. Ohne Kupplung darf nicht gezogen werden.','Ausstattung'),
+TF('Das Sennheiser-Soundsystem ist im VZ Extreme serienmäßig.',true,'Im VZ kostet es 975 € extra und ist nur mit Edge Paket und Reserverad als Notrad bestellbar.','Ausstattung'),
+TF('Der Formentor VZ hat Sportsitze in „Sharp Textil“.',true,'Die Schalensitze mit Dinamica oder Leder gibt es nur im Dynamic bzw. Progressive Design Paket.','Ausstattung'),
+TF('Das Winter-Paket mit Sitzheizung ist im Formentor VZ immer serienmäßig.',false,'Im VZ kostet es 500 €. Im Design-Paket ist es enthalten.','Ausstattung'),
+TF('Der SEAT Ibiza hat serienmäßig ein volldigitales 8-Zoll-Kombiinstrument.',true,'Ja, laut Preisliste (07/2026). Der Arona hat es ebenfalls.','Ausstattung'),
+F('Erkläre dem Kunden in zwei Sätzen den Unterschied zwischen Formentor VZ und VZ Extreme.','VZ ist die sportliche Basis (18", Sharp-Sitze, 12,9"-Display). VZ Extreme bringt 19", Schalensitze, HD-Matrix-LED, Assistenzpaket, Navi und Sennheiser mit.','Ausstattung')]});
+T.push({id:'f',n:'Fachbegriffe',i:'📖',q:[
+{l:'Paare finden',q:'Ordne den Begriff zu.',p:[['WLTP','Prüfverfahren für Verbrauch und Reichweite'],['UVP','Unverbindliche Preisempfehlung'],['Überführung','Lieferung vom Werk zum Händler'],['Inzahlungnahme','Altwagen wird angerechnet']]},
+{l:'Paare finden',q:'Ordne die Antriebsart zu.',p:[['BEV','Rein elektrisch'],['PHEV','Plug-in-Hybrid'],['MHEV','Mild-Hybrid'],['TDI','Diesel mit Turbo']]},
+{l:'Paare finden',q:'Ordne die Abkürzung zu.',p:[['ACC','Automatische Distanzregelung'],['DCC','Adaptive Fahrwerksregelung'],['OPF','Partikelfilter beim Benziner'],['DSG','Doppelkupplungsgetriebe']]},
+M('Wofür stehen HSN und TSN?','Hersteller- und Typschlüsselnummer im Fahrzeugschein','Höchstgeschwindigkeit und Tankinhalt','Händler- und Typnummer','Die Versicherung braucht sie. Beim Formentor ist die HSN 7593.','Fachbegriff'),
+M('Was bedeutet „Systemleistung“ beim Hybrid?','Gesamtleistung aus Verbrenner und E-Motor','Leistung nur des Verbrenners','Ladeleistung','Beispiel: Formentor e-HYBRID 200 kW aus 130 kW Verbrenner plus 85 kW E-Motor (nicht addierbar).','Fachbegriff'),
+M('Was bedeutet „Drehmoment“ (Nm)?','Wie kräftig der Motor anzieht','Höchstgeschwindigkeit','Wie viel er verbraucht','Mehr Nm bedeutet mehr Durchzugskraft. Der 2.0 TDI hat 360 Nm.','Fachbegriff'),
+M('Was bedeutet „SoC“?','State of Charge, also der Ladezustand','Speed of Charging','System of Cars','Die Ladezeit wird z. B. von 10 auf 80 % SoC angegeben.','Fachbegriff'),
+M('Was bringt eine Wärmepumpe im E-Auto?','Sie heizt effizienter und spart Reichweite im Winter','Sie lädt schneller','Sie kühlt die Bremsen','Gerade bei Kälte macht sie sich bemerkbar.','Fachbegriff'),
+M('Was ist die „Zuladung“?','Zulässiges Gesamtgewicht minus Leergewicht','Das Gewicht des Anhängers','Das Gewicht der Batterie','Das Leergewicht rechnet Fahrer (75 kg) und 90 % Tankfüllung ein.','Fachbegriff'),
+M('Was ist „Gewährleistung“?','Gesetzliche Pflicht des Verkäufers bei Sachmängeln','Freiwillige Garantie des Herstellers','Eine Versicherung','Neuwagen: 2 Jahre gesetzlich. Die Herstellergarantie (5 Jahre bei Cupra) kommt freiwillig dazu.','Fachbegriff'),
+M('Was ist eine „Schlussrate“?','Hohe letzte Rate am Ende der Finanzierung','Die erste Rate','Die Anzahlung','Dadurch sind die monatlichen Raten niedriger.','Fachbegriff'),
+M('Wofür braucht man die „Typklasse“?','Einstufung des Modells für die Kfz-Versicherung','Einstufung für die Steuer','Einstufung für den Verbrauch','Es gibt sie für Haftpflicht, Teil- und Vollkasko.','Fachbegriff'),
+M('Was zahlt die Vollkasko zusätzlich zur Teilkasko?','Selbstverschuldete Schäden am eigenen Auto','Nur Glasschäden','Nur Diebstahl','Haftpflicht ist Pflicht. Teilkasko deckt u. a. Diebstahl, Glas und Hagel.','Fachbegriff'),
+M('Was bedeutet die „CO2-Klasse“?','Einstufung A bis G nach dem CO2-Ausstoß, A ist am besten','Einstufung für die Farbe','Das Baujahr','Elektroautos haben Klasse A, die starken Benziner oft F oder G.','Fachbegriff'),
+M('Was ist die „THG-Quote“?','E-Auto-Halter verkaufen CO2-Einsparung gegen Prämie','Eine Steuer auf Benziner','Ein Garantiepaket','Sie wird jährlich über Anbieter beantragt. Die Höhe schwankt.','Fachbegriff'),
+M('Was ist „Launch Control“?','Funktion für maximale Beschleunigung aus dem Stand','Eine Einparkhilfe','Ein Ladeprogramm','Ob und in welcher Version es sie gibt, steht in der Preisliste des jeweiligen Modells.','Fachbegriff'),
+M('Was macht das Matrix-LED-Licht?','Blendet einzelne Segmente des Fernlichts aus','Beleuchtet nur den Innenraum','Wechselt die Farbe','So kann man dauerhaft Fernlicht fahren, ohne andere zu blenden.','Fachbegriff'),
+M('Was macht der „Front Assist“?','Notbremsassistent mit Fußgänger- und Radfahrererkennung','Fernlichtassistent','Parkassistent','Er bremst automatisch, wenn eine Kollision droht.','Fachbegriff'),
+M('Was macht der „Side Assist“?','Warnt vor Fahrzeugen im toten Winkel','Hält die Spur','Regelt den Abstand','Er gehört zum Fahrassistenz-Paket XL.','Fachbegriff'),
+M('Wofür ist „ISOFIX“?','Zur Befestigung von Kindersitzen','Für Anhänger','Für die Sitzheizung','Im Formentor in der 2. Reihe links und rechts, mit Top-Tether.','Fachbegriff'),
+TF('Die Neuwagen-Gewährleistung beträgt gesetzlich 2 Jahre.',true,'Ja. Die 5 Jahre bei Cupra sind eine zusätzliche Herstellergarantie.','Fachbegriff'),
+F('Erkläre dem Kunden „WLTP“ in einem Satz.','Ein genormtes Testverfahren, damit man Autos vergleichen kann. Im Alltag können Verbrauch und Reichweite abweichen.','Fachbegriff'),
+F('Erkläre den Unterschied zwischen Garantie und Gewährleistung.','Gewährleistung: gesetzlich, gegenüber dem Verkäufer, 2 Jahre. Garantie: freiwillig vom Hersteller, bei Cupra 5 Jahre oder 150.000 km.','Fachbegriff')]});
+add('v',[
+M('Der Kunde sagt: „Ich schaue nur.“ Was ist sinnvoll?','Freundlich bleiben, Hilfe anbieten und eine offene Frage stellen','Ihn in Ruhe lassen','Sofort den Preis nennen','So bleibt der Kontakt offen, ohne zu drängen.','Ablauf'),
+M('Was kommt direkt nach der Bedarfsanalyse?','Fahrzeugpräsentation','Vertrag','Übergabe','Erst zeigst du das Auto, das zum Bedarf passt.','Ablauf'),
+M('„Das Auto hat ein 12,9-Zoll-Display“ ist ein …','Merkmal','Nutzen','Einwand','Der Nutzen ergibt sich so: „… dann sehen Sie Navi und Medien auf einen Blick.“','Ablauf'),
+M('Wann sprichst du den Preis typischerweise an?','Wenn der Nutzen klar ist, nach Präsentation und Probefahrt','Sofort am Anfang','Nie, der Kunde fragt','Wer den Preis zu früh nennt, spricht nur über Geld statt über Wert.','Ablauf'),
+M('Welches ist ein typisches Kaufsignal?','Kunde fragt nach Lieferzeit und Zubehör','Kunde schaut aufs Handy','Kunde verabschiedet sich','Fragen zu Details nach dem Kauf zeigen, dass er sich schon im Auto sieht.','Ablauf'),
+M('Was gehört zur Fahrzeugübergabe?','Einweisung, Papiere, Schlüssel und Nachbetreuung','Nur der Schlüssel','Nur die Rechnung','Eine gute Übergabe schafft Vertrauen und Folgekäufe.','Ablauf'),
+TF('Ein Autokauf braucht rechtlich zwingend die Schriftform.',false,'Ein Kaufvertrag ist formfrei. Im Handel wird die verbindliche Bestellung trotzdem schriftlich gemacht.','Ablauf'),
+TF('Die Probefahrt sollte vor der Preisverhandlung stattfinden.',true,'Wer das Auto erlebt hat, entscheidet leichter. Das gibt dir Argumente für den Preis.','Ablauf'),
+F('Nenne die Phasen eines Verkaufsgesprächs in Reihenfolge.','Begrüßung, Bedarfsanalyse, Präsentation, Probefahrt, Angebot und Preis, Abschluss, Übergabe, Nachbetreuung.','Ablauf')]);
+add('k',[
+M('Der Kunde sagt: „Der Händler nebenan hat Rabatt gegeben.“ Dein bester Satz?','„Gern. Gleiche Ausstattung und Konditionen? Dann zeige ich Ihnen, was wir noch bieten.“','„Dann kaufen Sie dort.“','„Das glaube ich nicht.“','Nicht abwerten und nicht sofort nachgeben. Vergleichbarkeit klären, Mehrwert zeigen.','Schwieriger Kunde'),
+M('Der Kunde hat Halbwissen aus dem Netz („E-Auto-Akkus halten nur 5 Jahre“). Was tust du?','Nach der Quelle fragen und mit Fakten antworten: 8 Jahre / 160.000 km Batteriegarantie','Ihn belehren','Ihm zustimmen','Respektvoll bleiben, nicht bloßstellen und mit Zahlen überzeugen.','Schwieriger Kunde'),
+M('Der Kunde sagt: „Mein Mann entscheidet das.“ Was ist klug?','Den Entscheider einladen und Termin für gemeinsame Probefahrt anbieten','Alles allein verhandeln','Das Angebot zurückziehen','So sprichst du mit der Person, die kauft.','Schwieriger Kunde'),
+M('Der Kunde ist wütend wegen der langen Lieferzeit. Was ist falsch?','Das Problem kleinreden','Zuhören und Verständnis zeigen','Ehrlich informieren','Ernst nehmen, ehrlich bleiben, Lösung suchen (z. B. Lagerfahrzeug).','Schwieriger Kunde'),
+M('Der Kunde vergleicht mit einer anderen Marke. Was machst du?','Nach seinen Prioritäten fragen und die Stärken fair darstellen','Die andere Marke schlechtmachen','Nichts sagen','Wer andere schlechtmacht, wirkt unsicher.','Schwieriger Kunde'),
+M('Der Kunde sagt: „Ich warte auf bessere Preise.“ Beste Antwort?','Nach dem Grund fragen und Vorteile von heute nennen (Lieferzeit, Aktionen, Garantie)','Ihn drängen','Den Preis sofort senken','Dahinter steckt oft Unsicherheit. Finde den eigentlichen Einwand.','Schwieriger Kunde'),
+M('Der Kunde: „Kann ich was in Zahlung geben?“','Ja, das Altfahrzeug wird bewertet und angerechnet','Nein, nie','Nur mit Barzahlung','Die Inzahlungnahme senkt den Preis, braucht aber eine Bewertung.','Einfacher Kunde'),
+M('Der Kunde fragt: „Was kostet der Strom für 100 km?“','Verbrauch (kWh) mal Strompreis, z. B. 15 kWh × 0,30 € ≈ 4,50 €','Einen festen Preis','Das kann man nicht sagen','Zu Hause ist es meist günstiger, an Schnellladern teurer.','Einfacher Kunde'),
+M('Der Kunde: „Ich habe keine Wallbox.“','Nach Lademöglichkeiten fragen (Arbeit, öffentlich, Steckdose) und prüfen','Dann ist ein E-Auto nichts für Sie','Eine Wallbox verkaufen','Viele Kunden laden auch ohne Wallbox. Der Alltag entscheidet.','Einfacher Kunde'),
+M('Ist Cupra „einfach ein SEAT“?','Nein, es ist eine eigene Marke mit sportlichem Charakter, aber gleicher Konzernbasis','Ja, ganz genau','Nein, ein anderer Konzern','Cupra gehört wie SEAT zur Volkswagen-Gruppe und hat ein eigenes Profil.','Einfacher Kunde')]);
+T.push({id:'h',n:'Typische Kundenfragen',i:'🙋',q:[
+M('Kunde: „Was ist der Unterschied zwischen Born und Tavascan?“','Born: kompakter Elektro-Hatchback (ca. 4,32 m). Tavascan: Elektro-SUV-Coupé (ca. 4,64 m)','Born ist ein Hybrid','Beide sind gleich groß','Der Tavascan ist größer und hat mehr Platz und Ausstattung.','Kundenfrage'),
+M('Kunde: „Wie lange hält die Batterie?“','8 Jahre oder 160.000 km, mit mindestens 70 % Akkuleistung','Genau 5 Jahre','Das weiß niemand','Das ist die Hochvoltbatterie-Garantie. Zusätzlich gibt es eine gestaffelte Mindestkapazität.','Kundenfrage'),
+M('Kunde: „Kann ich mit dem Formentor einen Anhänger ziehen?“','Ja, gebremst bis 1.500–1.700 kg, je nach Motor, mit Anhängerkupplung','Nein, nie','Nur beim Diesel','Die Kupplung ist optional (1.020 €). Die Anhängelast steht in den technischen Daten.','Kundenfrage'),
+M('Kunde: „Wie schnell lädt er an der Haushaltssteckdose?“','Sehr langsam, etwa 2,3 kW. Besser ist eine Wallbox mit bis zu 11 kW','Genauso schnell wie an der Säule','Gar nicht','Für den Alltag: Wallbox. Die Steckdose ist nur für den Notfall.','Kundenfrage'),
+M('Kunde: „Warum steht beim Hybrid nur 1,5 l Verbrauch?“','Gewichteter Wert, setzt regelmäßiges Laden voraus. Ohne Laden etwa 5,5 l','Das ist ein Fehler','Das gilt immer','Ehrlich erklären, sonst gibt es später Beschwerden.','Kundenfrage'),
+M('Kunde: „Es gab Rückrufe beim Born. Muss ich mir Sorgen machen?“','Ehrlich bestätigen, FIN prüfen lassen und die Lösung über die Werkstatt erklären','Abwiegeln','Das Thema wechseln','Offenheit schafft Vertrauen. Nur sagen, was du sicher weißt.','Kundenfrage'),
+M('Kunde fragt etwas, das du nicht weißt (z. B. exakte Anhängelast). Was tust du?','Ehrlich sagen: „Das klär ich sicher für Sie“, nachschlagen und zeitnah zurückmelden','Etwas schätzen','Das Thema ignorieren','Falsche Angaben können Haftung und Ärger bedeuten. Nachschlagen in Preisliste oder Datenblatt.','Wenn du es nicht weißt'),
+M('Wo schlägst du technische Daten zuverlässig nach?','Aktuelle Preisliste und technisches Datenblatt des Herstellers','Im Internetforum','Aus dem Gedächtnis','Preislisten mit Stand-Datum sind verbindlich. Alles andere kann veraltet sein.','Wenn du es nicht weißt'),
+M('Kunde: „Gibt es noch Rabatt?“','Nutzen und Ausstattung klären, dann sagen, was ich prüfen kann','Direkt 10 % anbieten','„Nein, nie.“','Erst Wert klären, dann Konditionen. Nichts versprechen, was du nicht darfst.','Kundenfrage'),
+M('Kunde: „Was ist der Unterschied zwischen Raval Endurance und VZ?“','Endurance 155 kW (211 PS), VZ 166 kW (226 PS) mit sportlicherem Auftritt','Endurance hat die kleine Batterie','Es gibt keinen','Beide haben 52 kWh netto. Der VZ ist stärker und sportlicher.','Kundenfrage'),
+TF('Ein Kunde darf einen Gebrauchtwagen nach 2 Jahren immer zurückgeben.',false,'Es gilt die Gewährleistung für Sachmängel, kein generelles Rückgaberecht.','Kundenfrage'),
+TF('Ein höherer Preis ist immer ein Zeichen für mehr Nutzen im Gespräch.',false,'Der Nutzen muss für den Kunden klar sein. Nur dann ist ein Preis verständlich.','Kundenfrage')]});
+T.push({id:'p',n:'Preise & Pakete',i:'💶',q:[
+M("Was kostet der SEAT Ibiza mindestens laut Preisliste (Stand 28.10.2026)?","19.910 € (1.0 MPI, 59 kW)","24.440 €","16.990 €","Das ist der Einstieg mit Basisausstattung. Die Klimaanlage kostet dort noch 965 € extra.","Preise"),
+M("Ab welchem Preis startet der SEAT Arona (Preisliste Stand 28.10.2026)?","24.440 € (TSI 70 kW, 5-Gang)","19.910 €","29.990 €","Der Arona beginnt in der Basisausstattung erst bei 24.440 €. Style startet bei 25.690 €.","Preise"),
+M("Welche Ausstattungslinien gibt es beim SEAT Ibiza?","Ibiza, Style, FR, FR Black Edition","Reference, Style, Xcellence","Basic, Comfort, Sport","Das Topmodell ist der FR Black Edition ab 30.240 €.","Preise"),
+M("Was kostet der Ibiza FR mindestens und mit welchem Motor beginnt er?","ab 26.010 €, ab TSI 70 kW","ab 19.910 €, mit MPI","ab 30.240 €, nur als DSG","Den FR gibt es erst ab dem 1.0 TSI mit 70 kW. Den MPI gibt es nur in Basis und Style.","Preise"),
+M("Der Kunde wählt den Ibiza FR (26.010 €) und Metallic-Lackierung (710 €). Wie hoch ist der Preis?","26.720 €","26.010 €","27.200 €","26.010 € + 710 € = 26.720 €. Die Farbe Weiß ist ohne Aufpreis, Fiord Blau kostet 380 €.","Preise"),
+M("Das Ibiza Style TECH Paket kostet 1.010 € und hat 1.550 € Preisvorteil. Was kostet die Ausstattung einzeln?","2.560 €","540 €","1.550 €","Der Preisvorteil ist die Ersparnis gegenüber dem Einzelkauf: 1.010 € + 1.550 € = 2.560 €.","Preise"),
+M("Was kostet das Ibiza FR TECH Paket?","865 €","1.010 €","1.300 €","Der Preisvorteil liegt bei 1.300 €. Das Style TECH Paket kostet 1.010 € mit 1.550 € Vorteil.","Preise"),
+M("Was kostet das Panorama-Glasschiebedach beim Ibiza?","1.030 €","710 €","1.500 €","Das Panorama-Glasschiebedach kostet 1.030 €. Metallic kostet 710 €.","Preise"),
+M("Was kostet beim Arona die abnehmbare Anhängekupplung?","1.010 €","495 €","1.550 €","Die abnehmbare Anhängekupplung kostet 1.010 €. Das Fahrassistenz-Paket XL kostet 495 €.","Preise"),
+M("Wie teuer ist der Arona FR Black Edition gegenüber dem FR mit gleichem Motor?","1.970 € mehr","1.000 € mehr","3.500 € mehr","Der Preisvorteil des Black Edition liegt bei 1.900 €, der Aufpreis zum FR bei 1.970 €.","Preise"),
+M("Was kostet der Cupra Born mit 140 kW und 58 kWh (Preisliste, Brutto)?","39.990 €","45.990 €","29.990 €","Der Born Endurance mit 170 kW und 79 kWh kostet 45.990 €. Der VZ kostet 50.990 €.","Preise"),
+M("Wie viel Aufpreis hat der Born VZ gegenüber dem Born Endurance (beide 79 kWh)?","5.000 €","10.000 €","2.500 €","VZ 50.990 € minus Endurance 45.990 € = 5.000 €.","Preise"),
+M("Wie viel mehr kostet der Born mit 79 kWh (170 kW) als der Born mit 58 kWh?","6.000 €","10.000 €","2.000 €","45.990 € minus 39.990 € = 6.000 €. Dafür gibt es 170 kW statt 140 kW und DC bis 183 kW statt 105 kW.","Preise"),
+M("Was kostet die Wärmepumpe (Heat Pump) beim Cupra Born?","1.080 €","200 €","2.500 €","Die Wärmepumpe hilft bei Effizienz und Reichweite, vor allem im Winter.","Preise"),
+M("Was kostet das Skyline Roof (Panorama-Glasdach) beim Born?","1.120 €","1.190 €","580 €","Das Glasdach lässt sich nicht öffnen und hat ein elektrisches Sonnenschutzrollo.","Preise"),
+M("Was ist beim Born das Cargo Pack für 180 €?","Variabler Gepäckraumboden","Eine Anhängekupplung","Ein Dachträger","Der variable Gepäckraumboden kostet beim Born 180 € extra.","Preise"),
+M("Wie teuer ist die Basis des Cupra Tavascan mit 140 kW?","49.900 €","54.400 €","39.990 €","Tavascan Endurance mit 210 kW und 77 kWh kostet 54.400 €, der VZ 58.950 €.","Preise"),
+M("Wie viel kostet der Tavascan VZ (250 kW) im Vergleich zum Endurance (210 kW)?","4.550 € mehr","2.000 € mehr","8.000 € mehr","58.950 € minus 54.400 € = 4.550 €.","Preise"),
+M("Was kostet die schwenkbare Anhängevorrichtung beim Tavascan?","1.550 €","280 €","2.500 €","Die Anhängevorrichtung ist schwenkbar mit elektrischer Entriegelung und wird beim CUPRA Partner eingebaut.","Preise"),
+M("Was kostet beim Tavascan das Winter Pack inklusive Wärmepumpe?","1.500 €","1.080 €","500 €","Das Winter Pack gibt es als PW1 und PW2 für je 1.500 €. PW2 enthält zusätzlich beheizbare seitliche Rücksitze.","Preise"),
+M("Was kostet der Cupra Raval Plus (99 kW, 37 kWh)?","29.850 €","34.790 €","24.990 €","Raval Endurance (155 kW) kostet 34.790 €, Raval VZ (166 kW) kostet 39.990 €.","Preise"),
+M("Wie viel mehr kostet der Raval VZ gegenüber dem Raval Endurance?","5.200 €","2.000 €","9.000 €","39.990 € minus 34.790 € = 5.200 €. Beide haben 52 kWh netto.","Preise"),
+M("Was kostet das Navigationssystem mit 12,9\" Display beim Raval?","750 €","860 €","2.300 €","Es ist vorbereitet für CUPRA CONNECT mit 10 Jahren kostenloser Laufzeit. Beim Born kostet es 850 €, beim Terramar 860 €.","Preise"),
+M("Was kostet der Cupra Leon 1.5 TSI (110 kW, 6-Gang) laut Preisliste?","37.790 €","41.970 €","33.490 €","Der Leon eTSI mit 118 kW kostet 41.215 €, der 2.0 TDI 43.090 €.","Preise"),
+M("Welcher Cupra Leon ist günstiger: VZ 1.5 e-HYBRID (200 kW) oder VZ 2.0 TSI (239 kW)?","Der VZ e-HYBRID mit 49.620 € statt 50.805 €","Der VZ 2.0 TSI","Beide gleich teuer","Der stärkere Benziner ist 1.185 € teurer als der Plug-in-Hybrid.","Preise"),
+M("Was kostet der Cupra Leon 1.5 e-HYBRID mit 150 kW (204 PS)?","44.715 €","49.620 €","38.990 €","Der Leon e-HYBRID mit 200 kW (VZ) kostet 49.620 €.","Preise"),
+M("Was kostet der Cupra Formentor 1.5 TSI mit 110 kW?","41.970 €","37.790 €","45.320 €","Der Formentor eTSI mit 118 kW (DSG) kostet 45.320 €.","Preise"),
+M("Was kostet der Formentor 1.5 e-HYBRID mit 150 kW (204 PS)?","50.145 €","54.705 €","44.990 €","Der VZ e-HYBRID mit 200 kW kostet 54.705 €.","Preise"),
+M("Was kostet der Formentor VZ 2.0 TSI 4Drive mit 245 kW (333 PS)?","57.895 €","51.745 €","65.000 €","Der VZ mit 195 kW (Frontantrieb) kostet 51.745 €.","Preise"),
+M("Was kostet der Formentor VZ5 mit 2.5 TSI und 287 kW (390 PS)?","73.210 €","57.895 €","65.990 €","Der VZ5 CUSTOM by ABT kostet 75.465 €.","Preise"),
+M("Was kostet der Cupra Terramar 1.5 eTSI mit 118 kW?","45.280 €","49.980 €","39.990 €","Der Terramar 2.0 TSI 4Drive mit 150 kW kostet 49.980 €, der e-HYBRID mit 150 kW 52.000 €.","Preise"),
+M("Wie viel Aufpreis hat der Terramar VZ e-HYBRID (200 kW) gegenüber dem e-HYBRID (150 kW)?","6.410 €","3.000 €","10.000 €","58.410 € minus 52.000 € = 6.410 €. Dafür gibt es mehr Leistung, die 19\" Räder, DCC und mehr Serienausstattung.","Preise"),
+M("Was kostet der Terramar VZ 2.0 TSI 4Drive mit 195 kW (265 PS)?","57.500 €","49.980 €","61.000 €","Der Terramar VZ mit Tribe Edition Sennheiser kostet als 2.0 TSI 59.200 €.","Preise"),
+M("Was kostet die Terramar Tribe Edition Sennheiser mit 1.5 eTSI?","48.860 €","45.280 €","55.460 €","Die Tribe Edition kostet beim 1.5 eTSI 3.580 € mehr als der normale Terramar.","Preise"),
+M("Was kostet das Sennheiser Soundsystem beim Terramar als Option?","970 €","410 €","1.290 €","Es hat 11 Lautsprecher inklusive 4 Aktuatoren, Subwoofer und 340 Watt Gesamtleistung. In der Tribe Edition ist es serienmäßig.","Preise"),
+M("Was kostet das INTELLIGENT DRIVE Paket XL beim Terramar?","1.290 €","980 €","2.400 €","Es enthält u. a. Head-up Display, Top View Kamera, Parklenkassistent, Spurwechselassistent und Travel Assist. Nur zusammen mit dem EDGE Paket.","Preise"),
+M("Was kostet die HD-Matrix-Scheinwerfer-Option beim Terramar?","980 €","860 €","1.550 €","Mit Projektionsfunktion und Welcome Ceremony. Nur in Verbindung mit dem EDGE Paket.","Preise"),
+TF("Die Preise in der Cupra-Preisliste sind der Endpreis, den der Kunde zahlt.",false,"Es sind unverbindliche Preisempfehlungen inklusive 19 % MwSt., zuzüglich Überführungskosten. Beim Born und Tavascan kommen auch Zulassungskosten dazu.","Preise"),
+TF("Der Cupra Leon VZ e-HYBRID (200 kW) kostet weniger als der Leon VZ 2.0 TSI (239 kW).",true,"49.620 € zu 50.805 €.","Preise"),
+TF("Der Terramar 1.5 e-HYBRID mit 150 kW ist teurer als der Terramar 2.0 TSI 4Drive mit 150 kW.",true,"52.000 € zu 49.980 €.","Preise"),
+{l:"Paare finden",q:"Ordne den Cupra Born dem Preis zu.",p:[["Born 140 kW, 58 kWh","39.990 €"],["Born 170 kW, 79 kWh","45.990 €"],["Born VZ 240 kW","50.990 €"]]},
+{l:"Paare finden",q:"Ordne den Cupra Raval dem Preis zu.",p:[["Raval Plus 99 kW","29.850 €"],["Raval Endurance 155 kW","34.790 €"],["Raval VZ 166 kW","39.990 €"]]},
+{l:"Paare finden",q:"Ordne den Cupra Tavascan dem Preis zu.",p:[["Tavascan 140 kW","49.900 €"],["Tavascan Endurance","54.400 €"],["Tavascan VZ","58.950 €"],["Endurance Black Edition","61.860 €"]]},
+{l:"Paare finden",q:"Ordne den Cupra Leon dem Preis zu.",p:[["1.5 TSI 110 kW","37.790 €"],["1.5 eTSI 118 kW","41.215 €"],["2.0 TDI 110 kW","43.090 €"],["1.5 e-HYBRID 150 kW","44.715 €"]]},
+{l:"Paare finden",q:"Ordne den Cupra Terramar dem Preis zu.",p:[["1.5 eTSI 118 kW","45.280 €"],["2.0 TSI 4Drive 150 kW","49.980 €"],["1.5 e-HYBRID 150 kW","52.000 €"],["VZ 2.0 TSI 195 kW","57.500 €"]]},
+{l:"Paare finden",q:"Ordne SEAT-Modell und Einstiegspreis zu.",p:[["Ibiza","19.910 €"],["Ibiza FR","26.010 €"],["Arona","24.440 €"],["Arona FR","30.040 €"]]}
+]});
+
+add('x',[
+M("Welche Räder hat der Cupra Terramar serienmäßig in der Basis?","18\" „Atomic Dark“","19\" „Cosmic“","20\" „Gravity Black Matt“","19\" gibt es im VZ, 20\" in der Tribe Edition Sennheiser.","Ausstattung"),
+M("Welche Felgen hat die Terramar Tribe Edition Sennheiser?","20\" „GRAVITY BLACK MATT“","18\" „Atomic Dark“","19\" „Cosmic“","Dazu gibt es das CUPRA Logo und den Schriftzug in Dark Chrome.","Ausstattung"),
+M("Was ist beim Terramar VZ gegenüber dem normalen Terramar serienmäßig dabei?","Adaptive Fahrwerksregelung DCC, ACC, elektrische Heckklappe","Nur größere Räder","Nur der stärkere Motor","Dazu kommen Memory-Sitz, Sitzheizung, Kessy und 3-Zonen-Climatronic. DCC gibt es serienmäßig nur für die 195-kW- und die 200-kW-Version.","Ausstattung"),
+M("Was bedeutet das „Virtual Pedal“ beim Terramar?","Sensorgesteuerte Öffnung und Schließung der Heckklappe per Fußbewegung","Ein zweites Gaspedal","Eine Rekuperationsstufe","Der Kunde kann die elektrische Heckklappe mit einer Fußbewegung unter dem Stoßfänger bedienen. Im VZ ist sie serienmäßig.","Ausstattung"),
+M("Was ist beim Terramar in der Basis bereits serienmäßig an Infotainment?","12,9\" Display, Wireless Charger, Full Link Wireless, 10,25\" Virtual Cockpit","Nur ein 8\" Radio","Navigation mit 12,9\" ohne Aufpreis","Das Navigationssystem RN4 kostet 860 € extra. Full Link Wireless funktioniert mit Android Auto und Apple CarPlay.","Ausstattung"),
+M("Wie viele USB-C-Anschlüsse hat der Terramar serienmäßig?","4 (2 vorn, 2 für die 2. Reihe)","2","6","Es sind 2 USB-C-Schnittstellen vorn und 2 USB-C-Ladebuchsen hinten.","Ausstattung"),
+M("Wie viele Lautsprecher hat das Sennheiser-System im Terramar?","11 (inklusive 4 Aktuatoren), 340 Watt","6, 100 Watt","9, 340 Watt","Die Basis hat 9 Lautsprecher. In der Tribe Edition Sennheiser ist das Sennheiser-System serienmäßig.","Ausstattung"),
+M("Was gehört zum INTELLIGENT DRIVE Paket XL im Terramar?","Head-up Display, Top View Kamera, Park Assist, Side Assist, Travel Assist","Nur Sitzheizung","Nur Navi und Soundsystem","Es gibt es für 1.290 € und nur zusammen mit dem EDGE Paket.","Ausstattung"),
+M("Was ist die Aufgabe des „Side Assist“?","Spurwechselassistent mit Ausparkassistent und Ausstiegswarnung","Seitenairbag","Seitenscheibenheizung","Der Spurwechselassistent warnt vor Fahrzeugen im toten Winkel und beim Ausparken.","Ausstattung"),
+M("Welche Antriebsart hat der Cupra Born?","Heckantrieb","Frontantrieb","Allradantrieb","Der Born hat einen Elektromotor an der Hinterachse. Der Raval hat Frontantrieb.","Ausstattung"),
+M("Welche Antriebsart hat der Cupra Raval?","Frontantrieb","Heckantrieb","Allradantrieb","Der Raval fährt mit Elektromotor an der Vorderachse.","Ausstattung"),
+M("Welche Tavascan-Variante hat Allradantrieb (4Drive Dual Engine)?","Der VZ mit 250 kW","Der Endurance mit 210 kW","Der 140 kW","Der Tavascan 140 kW und der Endurance haben Heckantrieb.","Ausstattung"),
+M("Welche Batteriechemie hat der Born mit 58 kWh?","Lithium-Eisenphosphat (LFP)","Nickel-Mangan-Kobalt (NMC)","Blei-Säure","Die großen Batterien (79 kWh) sind NMC. Das gilt auch für den Tavascan: 58 kWh LFP, 77 kWh NMC.","Ausstattung"),
+M("Welche Zusatzfunktion hat das Lenkrad der Born-Versionen mit 170 kW und 240 kW?","e-Boost Activator mit Cupra Mode Selector und Rekuperations-Wippen","Eine Heizung hinter dem Lenkrad ohne Schalter","Ein Touchscreen","Die 140-kW-Version hat ein beheizbares Supersport-Multifunktionslenkrad in Leder ohne e-Boost.","Ausstattung"),
+M("Für wie lange ist die e-Boost-Maximalleistung beim Born verfügbar?","Max. 30 Sekunden","Dauerhaft","Max. 3 Minuten","Die Maximalleistung gilt max. 30 Sekunden und nur bei bestimmten Temperaturen und Ladezustand.","Ausstattung"),
+M("Für wie lange ist die Maximalleistung beim Tavascan 250 kW / 210 kW abrufbar?","Max. 18 Sekunden","Dauerhaft","Max. 5 Minuten","Die Verfügbarkeit hängt von Temperatur und Ladezustand ab. Die verfügbare Leistung zeigt das Fahrzeug an.","Ausstattung"),
+M("Welches Ladeziel empfiehlt Cupra beim Tavascan für den täglichen Gebrauch?","80 %","100 %","50 %","Das schont die Batterie. Für Langstrecken kann man auf 100 % umstellen.","Ausstattung"),
+M("Welche Ausstattung ist beim Cupra Born VZ serienmäßig ohne Aufpreis dabei (Extra Key)?","Zweiter physischer Fahrzeugschlüssel","Panoramadach","Wärmepumpe","Beim VZ ist der zweite Schlüssel Serie. Beim Born und Endurance ist er auf Wunsch für 0 € bestellbar.","Ausstattung"),
+M("Welche Zusatzausstattung enthält der Born Immersive Pack?","Sennheiser Soundsystem mit 10 Lautsprechern und Smart Ambient Light","Ladekabel für die Haushaltssteckdose","Panorama-Glasdach","Der Pack kostet 720 € (beim VZ 575 €). Beim VZ 240 kW ist das Smart Ambient Light schon Serie.","Ausstattung"),
+M("Was ist in der Basis des SEAT Ibiza Serie?","8,25\" Infotainment, 8\" TFT, 6 Airbags, Front Assist, LED","Klimaautomatik und ACC","Navi mit 9,2\" Display","Klimaanlage (965 €) und ACC sind in der Basis nicht Serie.","Ausstattung"),
+M("Ab welcher Linie hat der Ibiza die Climatronic serienmäßig?","FR","Style","Basis","Der Style hat die einfache Klimaanlage. Der FR hat Climatronic, ACC, Travel Assist und Rückfahrkamera.","Ausstattung"),
+M("Was bekommt man beim Ibiza FR Black Edition zusätzlich zum FR?","10,25\" Virtual Cockpit, 9,2\" Navi, 18\" Performance Black, Sportschalensitze","Allradantrieb","Ein Panoramadach","Dazu gibt es das Ablagen-Paket mit Wireless Charger und die schwarze Sportpedalerie.","Ausstattung"),
+M("Welche Räder hat der Ibiza in der Basis?","15\" „Enjoy 20/1“","17\"","14\"","Style hat 16\" „Design 20/1“. Beim Arona ist 16\" „Design 20/1“ schon in der Basis Serie.","Ausstattung"),
+M("Ab welcher Linie hat der Arona die adaptive Geschwindigkeitsregelanlage (ACC)?","Ab Style","Ab FR","Nur im Black Edition","Der Arona Style hat ACC, Klimaanlage und Lederlenkrad. Beim Ibiza gibt es ACC erst ab FR.","Ausstattung"),
+M("Was hat der Arona FR Black Edition außen Besonderes?","Fahrzeugdach in Midnight Schwarz und 18\" „Performance Black“","Ein Panoramadach in Gold","Ein Faltdach","Dazu kommen Sportschalensitze, 10,25\" Virtual Cockpit, 9,2\" Navi.","Ausstattung"),
+M("Welche Reifengrößen hat der Cupra Raval laut Preisliste?","215/50 R18 und 235/40 R19","195/65 R15 und 205/55 R16","225/35 R20","Dazu gibt es einen Ganzjahresreifen in 215/50 R18 mit Schneegriffigkeit.","Ausstattung"),
+M("Welche Reifen gibt es für den Formentor VZ5?","245/45 R18, 245/40 R19 und Ganzjahresreifen 245/45 R18","195/65 R15","255/35 R21","Der VZ5 hat 4Drive und einen 5-Zylinder-Motor mit 390 PS.","Ausstattung")
+]);
+
+add('a',[
+M("Was leistet der Formentor VZ5 und wie beschleunigt er?","287 kW (390 PS), 0–100 km/h in 4,2 s","245 kW (333 PS), 4,8 s","215 kW (292 PS), 5,5 s","Der VZ5 hat einen 2,5-Liter-5-Zylinder, 480 Nm und eine Höchstgeschwindigkeit von 280 km/h.","Motoren"),
+M("Welchen Verbrauch hat der Formentor VZ5 laut Preisliste?","10,1–10,2 l/100 km, CO₂-Klasse G","6,0–6,4 l/100 km","7,8–7,9 l/100 km","Er braucht Super Plus oder mindestens 95 ROZ. CO₂: 229–231 g/km.","Motoren"),
+M("Welcher Motor hat 5 Zylinder bei Cupra?","Formentor VZ5 (2.5 TSI)","Formentor 1.5 TSI","Leon 2.0 TDI","Alle anderen Benziner und Diesel haben 4 Zylinder (die 1.5 TSI und eTSI ebenso).","Motoren"),
+M("Wie schnell ist der Terramar 2.0 TSI 195 kW von 0 auf 100 km/h?","5,9 s","7,1 s","9,0 s","Der 150-kW-Motor braucht 7,1 s, der 1.5 eTSI 9,0 s. Die Höchstgeschwindigkeit liegt bei 243 km/h.","Motoren"),
+M("Welches Drehmoment hat der Terramar 2.0 TSI mit 195 kW?","400 Nm","250 Nm","320 Nm","Der 150-kW-Motor hat 320 Nm, der 1.5 eTSI 250 Nm.","Motoren"),
+M("Wie hoch ist der kombinierte WLTP-Verbrauch des Terramar 1.5 eTSI (118 kW)?","6,1–6,6 l/100 km","7,5–8,0 l/100 km","4,8–5,1 l/100 km","Der 2.0 TSI 4Drive mit 150 kW kommt auf 7,5–8,0 l, der mit 195 kW auf 8,4–8,7 l.","Motoren"),
+M("Wie hoch ist die gebremste Anhängelast des Terramar 2.0 TSI 4Drive?","2.200 kg","1.800 kg","750 kg","Der eTSI darf 1.800 kg ziehen, die ungebremste Last liegt bei allen bei 750 kg.","Motoren"),
+M("Wie viel Kofferraum hat der Terramar (Benziner / e-HYBRID)?","540 l / 450 l","450 l / 540 l","400 l / 300 l","Beim e-HYBRID sitzt die Batterie im Fahrzeug, daher ist der Kofferraum kleiner.","Motoren"),
+M("Wie lang ist der Cupra Terramar?","4.519 mm","4.250 mm","4.800 mm","Radstand 2.681 mm. Die Höhe mit Dachreling beträgt 1.586 mm.","Motoren"),
+M("Wie groß ist die Netto-Batterie beim Terramar e-HYBRID?","18,9 kWh (brutto 24,6 kWh)","19,7 kWh","14,1 kWh","Reichweite elektrisch 107–116 km nach WLTP. Beim Formentor e-HYBRID sind es 19,7 kWh netto.","Motoren"),
+M("Wie viel Sprit braucht der Leon 1.5 e-HYBRID (150 kW) gewichtet kombiniert?","1,2–1,4 l/100 km","5,0–5,4 l/100 km","3,0–3,5 l/100 km","Bei entladener Batterie sind es 5,0–5,4 l. Der Stromverbrauch liegt bei 12,8–13,2 kWh/100 km.","Motoren"),
+M("Wie viel Leistung hat der Leon VZ 2.0 TSI laut Preisliste?","239 kW (325 PS)","195 kW (265 PS)","221 kW (300 PS)","Verbrauch 7,5–7,6 l/100 km, CO₂-Klasse F. Der Leon VZ e-HYBRID leistet 200 kW (272 PS).","Motoren"),
+M("Wie viel verbraucht der Formentor 2.0 TDI (110 kW) laut Preisliste?","5,1–5,4 l/100 km","6,0–6,4 l/100 km","7,4–7,8 l/100 km","CO₂-Emissionen 133–141 g/km, Klasse D–E. Beim Leon 2.0 TDI sind es 4,8–5,1 l.","Motoren"),
+M("Welche Leistung hat der Formentor 2.0 TSI 4Drive in der Basis?","150 kW (204 PS)","195 kW (265 PS)","245 kW (333 PS)","195 kW und 245 kW gibt es nur im VZ.","Motoren"),
+M("Wie hoch ist die Maximalleistung des Raval Plus?","99 kW (135 PS)","155 kW (211 PS)","85 kW (116 PS)","Er hat 264 Nm, 0–100 in 9,5 s und 160 km/h Spitze.","Motoren"),
+M("Wie schnell beschleunigt der Raval VZ von 0 auf 100 km/h?","6,8 s","7,1 s","9,5 s","Der Endurance braucht 7,1 s, der Plus 9,5 s. Der VZ schafft 190 km/h.","Motoren"),
+M("Wie schnell ist der Born VZ (240 kW)?","0–100 in 5,6 s, 200 km/h","0–100 in 7,0 s, 160 km/h","0–100 in 8,0 s, 160 km/h","Der Born 170 kW braucht 7,0 s, der 140 kW 8,0 s. Das Drehmoment beim VZ ist 545 Nm.","Motoren"),
+M("Wie beschleunigt der Tavascan VZ (250 kW) auf 100 km/h?","5,5 s","6,8 s","8,6 s","Der Endurance (210 kW) braucht 6,8 s, der 140 kW 8,6 s. Der VZ und der Endurance erreichen 180 km/h.","Motoren"),
+M("Welche Anhängelast darf der Tavascan VZ gebremst ziehen?","1.800 kg","1.000 kg","750 kg","Der Tavascan 140 kW und der Endurance dürfen 1.000 kg ziehen.","Motoren"),
+M("Welche Anhängelast darf der Raval Endurance gebremst ziehen?","1.200 kg","750 kg","1.800 kg","Der Raval Plus darf 750 kg ziehen. Ungebremst sind es bei allen 750 kg.","Motoren"),
+TF("Alle Cupra-Benziner mit TSI-Motor haben einen Partikelfilter (OPF).",true,"Laut Preisliste haben alle TSI-Motoren einen OPF und alle Motoren Start&Stop.","Motoren"),
+TF("Der Formentor VZ5 darf mit Normalbenzin (E5, 91 ROZ) getankt werden.",false,"Er braucht schwefelfreies Super Plus bzw. mindestens 95 ROZ.","Motoren"),
+{l:"Paare finden",q:"Ordne den Terramar-Motor der Beschleunigung zu.",p:[["1.5 eTSI 118 kW","9,0 s"],["2.0 TSI 150 kW","7,1 s"],["2.0 TSI 195 kW","5,9 s"],["e-HYBRID 200 kW","7,3 s"]]},
+{l:"Paare finden",q:"Ordne den Born der Beschleunigung zu.",p:[["Born 140 kW","8,0 s"],["Born 170 kW","7,0 s"],["Born VZ 240 kW","5,6 s"]]},
+{l:"Paare finden",q:"Ordne den Tavascan der Beschleunigung zu.",p:[["Tavascan 140 kW","8,6 s"],["Tavascan Endurance 210 kW","6,8 s"],["Tavascan VZ 250 kW","5,5 s"]]}
+]);
+
+add('e',[
+M("Wie weit kommt der Born mit 79 kWh und 170 kW nach WLTP?","540–627 km","414–484 km","300–350 km","Der Born VZ schafft 553–630 km, der 140 kW 414–484 km.","Elektro"),
+M("Wie weit kommt der Tavascan Endurance (210 kW, 77 kWh) nach WLTP?","472–557 km","403–441 km","300–350 km","Der VZ schafft 455–527 km, der 140 kW 403–441 km.","Elektro"),
+M("Wie schnell lädt der Tavascan mit 77 kWh per DC?","135 kW (10–80 % in 29 Minuten)","183 kW","105 kW","Der Tavascan mit 58 kWh lädt mit 105 kW (26 Minuten).","Elektro"),
+M("Wie lange dauert AC-Laden mit 11 kW beim Tavascan Endurance (0–100 %)?","ca. 8 Stunden","ca. 6 Stunden","ca. 29 Minuten","Beim Tavascan 140 kW mit 58 kWh sind es ca. 6 Stunden.","Elektro"),
+M("Wie schnell lädt der Raval Plus (37 kWh) per DC?","88 kW (10–80 % in 23 Minuten)","105 kW","50 kW","Der Raval Endurance und VZ mit 52 kWh laden mit 105 kW in 24 Minuten.","Elektro"),
+M("Wie lange dauert AC-Laden mit 11 kW beim Raval Plus (0–100 %)?","ca. 4 Stunden","ca. 5,5 Stunden","ca. 8 Stunden","Raval Endurance und VZ brauchen ca. 5,5 Stunden.","Elektro"),
+M("Welche Reichweite schafft der Raval Plus (37 kWh) laut WLTP?","305–328 km","413–445 km","500–550 km","Der Raval Endurance schafft 413–445 km, der VZ 379–440 km.","Elektro"),
+M("Wie hoch ist der kombinierte Stromverbrauch des Raval Endurance?","13,6–14,8 kWh/100 km","20–22 kWh/100 km","10–11 kWh/100 km","Der Raval Plus verbraucht 13,8–15 kWh/100 km.","Elektro"),
+M("Wie lange lädt der Terramar e-HYBRID per DC mit 50 kW von 10 auf 80 %?","ca. 26 Minuten","ca. 2,5 Stunden","ca. 5 Minuten","Per AC mit 11 kW sind es bei 0–100 % ca. 2:30 Stunden.","Elektro"),
+M("Wie weit fährt der Terramar e-HYBRID rein elektrisch?","bis ca. 107–116 km (WLTP)","bis ca. 300 km","bis ca. 40 km","Im Stadtverkehr sind es 128–148 km. Winter und Autobahn reduzieren die Reichweite.","Elektro"),
+M("Wie lange gilt die Hochvoltbatterie-Garantie bei Cupra?","8 Jahre oder 160.000 km, mit 70 % Akkuleistung","5 Jahre oder 150.000 km","10 Jahre ohne Begrenzung","Es gilt, was zuerst eintritt. Die Neuwagengarantie läuft bis zu 5 Jahre oder 150.000 km.","Elektro"),
+M("Welche CO₂-Klasse haben die rein elektrischen Cupra-Modelle?","A","B","C","CO₂-Emissionen 0 g/km. Die Plug-in-Hybride haben gewichtet B, bei leerer Batterie D–E.","Elektro"),
+TF("Die Batteriekapazität im Prospekt ist die Brutto-Kapazität, nutzbar ist weniger.",true,"Beim Born 58 kWh sind es brutto 61 kWh, netto 58 kWh. Nutzbar ist der Netto-Wert.","Elektro"),
+TF("Der Raval Plus (37 kWh) lädt schneller per DC als der Raval Endurance (52 kWh).",false,"Der Plus lädt mit 88 kW, der Endurance mit 105 kW.","Elektro"),
+{l:"Paare finden",q:"Ordne Fahrzeug und DC-Ladeleistung zu.",p:[["Born 58 kWh","105 kW"],["Born 79 kWh","183 kW"],["Tavascan 77 kWh","135 kW"],["Raval 37 kWh","88 kW"]]}
+]);
+
+add('m',[
+M("Wie lange gilt die Neuwagengarantie bei Cupra?","Bis zu 5 Jahre oder 150.000 km, mindestens 2 Jahre ohne Kilometerbegrenzung","2 Jahre oder 50.000 km","3 Jahre oder 100.000 km","Es gilt, was zuerst eintritt. Garantiegeber ist die SEAT S.A.","Garantie"),
+M("Wie lange sind die erweiterten CUPRA CONNECT Dienste kostenfrei?","10 Jahre (bei Bestellung ab Werk ab 16.07.2025)","1 Jahr","3 Jahre","Voraussetzung sind eine Online-Registrierung in der My CUPRA App mit CUPRA ID und ein Vertrag mit der SEAT S.A. Die Datenkosten der Dienste in Europa trägt die SEAT S.A. Ausgenommen sind Apps aus dem In-Car App Store und Webradio.","Garantie"),
+M("Ab wann gilt die aktuelle CUPRA Herstellergarantie von 5 Jahren?","Für Fahrzeuge, die ab dem 21.12.2023 ab Werk bestellt wurden","Seit 2019","Nur für Elektroautos","Sie wird für alle Neuwagen der Marke für den deutschen Markt gewährt.","Garantie"),
+M("Wie groß ist der Cupra Terramar in der Länge und wie ist der Radstand?","4.519 mm lang, Radstand 2.681 mm","4.250 mm, 2.500 mm","4.800 mm, 2.900 mm","Die Breite beträgt 1.869 mm mit Außenspiegeln 2.087 mm.","Modelle"),
+M("Wie lang ist der SEAT Ibiza und wie viel Kofferraum hat er?","4.059 mm, 355 l","4.153 mm, 400 l","3.900 mm, 300 l","Bei umgeklappter Rücksitzbank sind es 1.165 l. Der Arona hat 400 l / 1.280 l.","Modelle"),
+M("Wie viel Kofferraum hat der Arona?","400 l (1.280 l umgeklappt)","355 l","540 l","Der Arona ist 4.153 mm lang. Der Ibiza hat 355 l.","Modelle"),
+M("Welche Karosserieform hat der Cupra Terramar?","Kompakt-SUV","SUV-Coupé","Kleinwagen","Der Tavascan ist ein Elektro-SUV-Coupé. Der Terramar hat Verbrenner und Plug-in-Hybrid.","Modelle"),
+M("Welche Tankgrößen hat der Terramar?","ca. 55 l Basis, 60 l 4Drive, 45 l e-HYBRID","ca. 40 l","ca. 70 l bei allen","Der e-HYBRID hat einen kleineren Tank wegen der Batterie.","Modelle")
+]);
+
+add('f',[
+M("Was bedeutet „gewichtet kombiniert“ beim Plug-in-Hybrid?","Rechnerischer Verbrauch aus elektrischem und Benzinbetrieb","Verbrauch nur mit leerer Batterie","Verbrauch mit Anhänger","Bei leerer Batterie steht in der Preisliste ein eigener, höherer Benzinverbrauch (z. B. 5,7–6,1 l beim Terramar).","Fachbegriff"),
+M("Was bedeutet „Kraftstoffverbrauch bei entladener Batterie“?","Verbrauch des Hybrids, wenn die Batterie leer ist und nur der Verbrenner fährt","Verbrauch beim Starten","Verbrauch im Stand","Das ist deutlich höher als der gewichtete Wert, weil der Hybrid dann wie ein Benziner läuft.","Fachbegriff"),
+M("Was heißt LFP bei einer Batterie?","Lithium-Eisenphosphat","Lithium-Fluor-Polymer","Langzeit-Fahr-Paket","Der Born und Tavascan mit 58 kWh und der Raval mit 37 kWh haben LFP, die größeren Batterien NMC.","Fachbegriff"),
+M("Was heißt NMC bei einer Batterie?","Nickel-Mangan-Kobalt","Netto-Maximal-Kapazität","Nachladen-Modus-Cupra","Diese Zellchemie sitzt in den größeren Batterien (z. B. Born 79 kWh, Raval 52 kWh).","Fachbegriff"),
+M("Was ist die „Zuladung“?","Gewicht, das zusätzlich zum Leergewicht geladen werden darf (Personen, Gepäck)","Das Gewicht des Anhängers","Das Gewicht der Batterie","Je nach Ausstattung ändert sich das Leergewicht und damit die mögliche Zuladung.","Fachbegriff"),
+M("Was ist die „Stützlast“?","Der Druck, den die Anhängerdeichsel auf die Kupplung ausüben darf","Das maximale Dachgewicht","Das Gewicht der Ladefläche","Beim Terramar sind es 80 kg, beim Born und Tavascan 75 kg.","Fachbegriff"),
+M("Wie hoch ist die zulässige Dachlast bei den Cupra-Modellen laut Preisliste?","In der Regel 75 kg","200 kg","20 kg","Die Dachlast steht für Terramar, Tavascan und Formentor VZ5 jeweils bei 75 kg.","Fachbegriff"),
+M("Was bedeutet „Anhängelast gebremst bei 12 % Steigung“?","Das Gewicht, das ein Anhänger mit eigener Bremse in dieser Steigung haben darf","Das Gewicht des Anhängers ohne Bremse","Das Gewicht der Kupplung","Ab 1.000 m Höhe sinkt die Motorleistung, deshalb werden je weitere 1.000 m 10 % vom Gespanngewicht abgezogen.","Fachbegriff"),
+M("Was bedeutet „Schneegriffigkeit: ja, Eisgriffigkeit: nein“ bei Ganzjahresreifen?","Ganzjahresreifen mit Schneeflockensymbol, aber keine Eisreifen","Winterreifen mit Spikes","Sommerreifen mit Schneefunktion","Die Ganzjahresreifen in den Preislisten haben Schneegriffigkeit, aber keine Eisgriffigkeit.","Fachbegriff"),
+M("Wofür steht HSN 7593?","Hersteller-Schlüsselnummer für CUPRA/SEAT","Höchstgeschwindigkeit","Hybrid-System-Nummer","Die TSN ist die Typschlüsselnummer, z. B. AQZ beim VZ5 oder ATE beim Born 140 kW.","Fachbegriff"),
+M("Was ist eine „Progressivlenkung“?","Lenkung, deren Übersetzung sich mit dem Lenkeinschlag verändert","Eine Lenkung mit Lenkradheizung","Eine Lenkung für Anhänger","Sie macht das Fahrzeug im Stadtverkehr handlicher und bei höheren Geschwindigkeiten stabiler. Sie ist im Terramar serienmäßig.","Fachbegriff"),
+M("Wofür steht „DCC“?","Dynamic Chassis Control (Adaptive Fahrwerksregelung)","Direct Charge Control","Digital Cruise Control","Sie passt die Dämpfer an die Fahrsituation und das Fahrprofil an. Beim Terramar VZ serienmäßig.","Fachbegriff"),
+M("Was ist „Car2X“?","Kommunikation zwischen Fahrzeugen und Infrastruktur, z. B. Warnung vor Gefahrenstellen","Eine Ladekarte","Ein Mietwagenservice","Es ist im Cupra Born serienmäßig.","Fachbegriff"),
+M("Was bedeutet „Tyre fit“?","Notfall-Reparaturset für Reifenpannen","Eine Reifendruckkontrolle","Ein Reifenwechsel-Service","Es ist beim Terramar serienmäßig, statt eines Reserverads.","Fachbegriff"),
+M("Was ist „ISOFIX“ mit „Top Tether“?","Befestigungssystem für Kindersitze","Ein Anhängersystem","Ein Diebstahlschutz","Beim Terramar am Beifahrersitz und in der 2. Reihe links und rechts serienmäßig.","Fachbegriff")
+]);
+
+add('h',[
+M("Kunde: „Ist der Preis in der Liste mein Endpreis?“","Nein. Es ist eine unverbindliche Preisempfehlung inkl. 19 % MwSt., zuzüglich Überführungskosten","Ja, mehr zahlt man nie","Nein, es kommen noch 19 % MwSt. dazu","Beim Born und Tavascan kommen auch Zulassungskosten dazu.","Kundenfrage"),
+M("Kunde: „Ich ziehe einen Wohnwagen mit 2 Tonnen. Welcher Terramar passt?“","Der 2.0 TSI 4Drive (bis 2.200 kg gebremst)","Der 1.5 eTSI","Jeder Terramar","Der 1.5 eTSI und der e-HYBRID 150 kW dürfen nur 1.800 kg ziehen. Der e-HYBRID 200 kW darf 2.000 kg.","Kundenfrage"),
+M("Kunde: „Wie lange gilt die Garantie auf die Batterie?“","8 Jahre oder 160.000 km, bei mindestens 70 % Akkuleistung","3 Jahre","Lebenslang","Es gilt, was zuerst eintritt. Die Garantie gilt nicht, wenn die Batterie nicht entsprechend der Betriebsanleitung genutzt wurde.","Kundenfrage"),
+M("Kunde: „Was ist CUPRA CONNECT und was kostet es?“","Online-Dienste, die 10 Jahre kostenfrei sind, wenn die ab Werk bestellte Ausstattung vorbereitet ist","Eine Ladekarte","Ein Navigationsgerät","Voraussetzung sind die My CUPRA App, eine CUPRA ID und ein Vertrag mit SEAT S.A. Für Apps im In-Car Store braucht der Kunde einen Mobilfunkvertrag.","Kundenfrage"),
+M("Kunde: „Ich will den Terramar mit Sennheiser. Muss ich das Soundsystem extra kaufen?“","Nur in der Basis und im VZ: 970 €. In der Tribe Edition Sennheiser ist es serienmäßig","Immer serienmäßig","Gibt es nicht","Die Option PA1 gibt es nur zusammen mit dem EDGE Paket.","Kundenfrage"),
+M("Kunde: „Warum ist der Cupra Leon VZ e-HYBRID günstiger als der VZ 2.0 TSI?“","Der Hybrid kostet 49.620 €, der 2.0 TSI 50.805 €. Preisliste prüfen und Unterschiede erklären","Das ist ein Fehler in der Liste","Der Hybrid ist immer teurer","Der Plug-in-Hybrid hat weniger kW (200 statt 239), aber Elektroantrieb und niedrigeren Verbrauch.","Kundenfrage"),
+M("Kunde: „Wie viel Unterschied ist beim Born zwischen 58 und 79 kWh?“","6.000 € Aufpreis, 170 kW statt 140 kW und DC bis 183 kW","Kein Unterschied","Nur der Preis","Die Reichweite steigt von 414–484 km auf 540–627 km.","Kundenfrage"),
+M("Kunde: „Der Raval soll mein Stadtauto sein. Welche Batterie reicht?“","Erst Alltag klären: Der Plus (37 kWh) schafft 305–328 km, der Endurance (52 kWh) 413–445 km","Immer die größte","Das spielt keine Rolle","Wer wenig fährt und zu Hause laden kann, spart mit dem Plus (29.850 €). Der Endurance kostet 34.790 €.","Kundenfrage"),
+M("Kunde: „Haben die Autos Ganzjahresreifen?“","Teilweise. Preislisten nennen Ganzjahresreifen mit Schneegriffigkeit, ohne Eisgriffigkeit","Alle Autos haben immer Winterreifen","Nein, nie","Die Reifen sind laut Liste beispielhaft und nicht Bestandteil des Angebots.","Kundenfrage")
+]);
+
+const K=(c,q,a,b,d,e,l)=>({l:l||"Kundensituation",c,q,o:[a,b,d],e});
+T.push({id:'b',n:'Bedarfsanalyse & Fahrzeugwahl',i:'🎯',q:[
+K("„Ich fahre jeden Tag 30 km in der Stadt, habe eine Wallbox und möchte unter 30.000 € bleiben.“","Welches Fahrzeug schlägst du zuerst vor?","Cupra Raval Plus (37 kWh, 29.850 €)","Cupra Formentor VZ5","Cupra Tavascan VZ","Der Raval Plus schafft 305–328 km nach WLTP und lädt zu Hause über Nacht (11 kW AC, ca. 4 h). Für 30 km am Tag reicht das locker, und das Budget passt.","Fahrzeugwahl"),
+K("„Wir ziehen im Sommer einen Wohnwagen mit rund 2.000 kg.“","Welches Fahrzeug passt?","Cupra Terramar 2.0 TSI 4Drive (2.200 kg gebremst)","Cupra Born (keine Anhängelast in der Preisliste)","Cupra Raval Endurance (1.200 kg)","Der Terramar 2.0 TSI 4Drive darf 2.200 kg gebremst ziehen. Der Tavascan VZ schafft 1.800 kg, der Raval 1.200 kg. Immer auch Stützlast (80 kg) und Führerscheinklasse ansprechen.","Fahrzeugwahl"),
+K("„Ich fahre 35.000 km im Jahr, fast nur Autobahn, und kann weder zu Hause noch bei der Arbeit laden.“","Was ist die ehrlichste Empfehlung?","Ein sparsamer Diesel, z. B. Leon 2.0 TDI (4,8–5,1 l/100 km)","Ein Plug-in-Hybrid, weil der immer am wenigsten verbraucht","Ein Elektroauto, egal wie die Lademöglichkeiten sind","Ohne Laden fährt ein Plug-in-Hybrid mit leerer Batterie (Terramar 5,7–6,1 l). Bei Vielfahrern ohne Lademöglichkeit ist der Diesel oft die beste Wahl. Ehrliche Beratung schafft Vertrauen.","Fahrzeugwahl"),
+K("„Ich will elektrisch fahren, brauche Allrad und muss 1,5 Tonnen ziehen.“","Welches Modell passt?","Cupra Tavascan VZ 4Drive (1.800 kg gebremst)","Cupra Born VZ","Cupra Raval VZ","Der Tavascan VZ hat Dual Engine 4Drive und darf 1.800 kg ziehen. Die Heckantriebs-Versionen dürfen nur 1.000 kg ziehen.","Fahrzeugwahl"),
+K("„Mein Sohn hat gerade den Führerschein. Klein, sicher und günstig soll es sein.“","Womit startest du?","SEAT Ibiza (ab 19.910 €, 6 Airbags, Front Assist serienmäßig)","Cupra Formentor VZ","Cupra Terramar VZ","Der Ibiza ist der günstigste Einstieg. Für Fahranfänger zählen Versicherung, Verbrauch und Sicherheit. Tipp: Das Fahrassistenz-Paket XL ansprechen.","Fahrzeugwahl"),
+K("„Ich möchte höher sitzen und bequem einsteigen, aber nicht viel ausgeben.“","Welches Modell passt?","SEAT Arona (ab 24.440 €)","SEAT Ibiza","Cupra Leon","Der Arona ist ein kompaktes SUV mit höherer Sitzposition und 400 l Kofferraum. Er ist günstiger als die Cupra-SUVs.","Fahrzeugwahl"),
+K("„Zwei Kinder, ein großer Hund und viel Gepäck im Urlaub. Wir fahren viel Kurzstrecke und können zu Hause laden.“","Was passt am besten?","Terramar e-HYBRID: Kurzstrecken elektrisch (107–116 km), Urlaub mit Benzin","Raval Plus","Formentor VZ5","Mit Lademöglichkeit fährt der e-HYBRID im Alltag fast elektrisch. Hinweis: Der Kofferraum ist beim e-HYBRID 450 l statt 540 l. Im Gespräch offen ansprechen.","Fahrzeugwahl"),
+K("„Ich will das schnellste Auto, das ihr habt. Geld ist zweitrangig.“","Was zeigst du?","Formentor VZ5 (390 PS, 0–100 km/h in 4,2 s)","Leon VZ e-HYBRID","Tavascan VZ","Der VZ5 hat einen 5-Zylinder mit 287 kW. Tavascan VZ (5,5 s) und Leon VZ 2.0 TSI (239 kW) sind ebenfalls sportlich.","Fahrzeugwahl"),
+K("„Ich will ein E-Auto, aber in den Urlaub fahren wir 900 km am Stück.“","Welcher Born passt besser?","Born mit 79 kWh: 540–627 km WLTP, DC bis 183 kW","Born mit 58 kWh, das reicht immer","Abraten von jedem Elektroauto","Mit 183 kW DC lädt der Born in etwa 29 Minuten von 10 auf 80 %. Eine Pause pro Etappe ist realistisch. Lieber ehrlich die Ladepausen planen als zu viel versprechen.","Fahrzeugwahl"),
+K("„Meine Frau fährt meist, sie mag kein Schalten.“","Was ist für die Konfiguration wichtig?","Auf DSG oder ein Elektroauto achten (Automatik)","Den 6-Gang-Schalter empfehlen, weil er günstiger ist","Das Thema ignorieren","Beim Ibiza und Arona gibt es DSG nur bei bestimmten Motoren. Elektroautos haben immer eine 1-Gang-Automatik.","Fahrzeugwahl"),
+M("Welche Frage gehört an den Anfang einer guten Bedarfsanalyse?","„Wofür und wie nutzen Sie Ihr Auto im Alltag?“","„Welche Farbe möchten Sie?“","„Wie viel Rabatt erwarten Sie?“","Erst Nutzung, Fahrstrecke, Personen und Lademöglichkeit klären. Farbe und Preis kommen später.","Bedarfsanalyse"),
+M("Was ist eine offene Frage?","Eine Frage, die nicht mit Ja oder Nein beantwortet werden kann","Eine Frage am Ende des Gesprächs","Eine Frage nach dem Budget","Offene Fragen beginnen meist mit W-Wörtern (Was, Wie, Wofür). Sie bringen den Kunden zum Erzählen.","Bedarfsanalyse"),
+M("Wann sind geschlossene Fragen sinnvoll?","Zum Bestätigen und Festlegen, z. B. „Ist Ihnen Allrad wichtig?“","Ganz am Anfang des Gesprächs","Nie","Geschlossene Fragen sichern Ergebnisse. Für das Erkunden der Wünsche sind offene Fragen besser.","Bedarfsanalyse"),
+M("Was ist „aktives Zuhören“?","Zuhören, nachfragen und das Gesagte in eigenen Worten zusammenfassen","Nicken und weiter präsentieren","Auf das Ende warten und dann widersprechen","Beispiel: „Wenn ich Sie richtig verstehe, ist Ihnen vor allem der Platz für die Kinder wichtig?“","Bedarfsanalyse"),
+M("Was ist die Nutzenargumentation (Merkmal – Vorteil – Nutzen)?","Ein Merkmal so erklären, dass der Kunde seinen persönlichen Nutzen sieht","Möglichst viele technische Daten aufzählen","Nur den Preis betonen","Beispiel: „Die elektrische Heckklappe mit Virtual Pedal (Merkmal) öffnet per Fuß (Vorteil). Sie haben also beide Hände für die Einkäufe frei (Nutzen).“","Bedarfsanalyse"),
+M("Welche Information brauchst du bei einem Elektroauto-Interessenten unbedingt?","Wo und wie er laden kann (zu Hause, Arbeit, öffentlich)","Seine Lieblingsfarbe","Welche Marke er früher fuhr","Ohne Lademöglichkeit wird ein E-Auto schnell zur Enttäuschung. Diese Frage entscheidet über Born, Raval oder doch Hybrid.","Bedarfsanalyse"),
+M("Der Kunde redet nur über den Preis. Was ist dein nächster Schritt?","Den Bedarf klären, um den Wert des passenden Fahrzeugs zeigen zu können","Sofort den höchsten Rabatt anbieten","Das günstigste Modell ohne Beratung anbieten","Wer nur über den Preis redet, vergleicht oft Äpfel mit Birnen. Erst Bedarf, dann Lösung, dann Preis.","Bedarfsanalyse"),
+M("Was ist ein typischer Fehler in der Bedarfsanalyse?","Zu früh ein Modell präsentieren, bevor der Bedarf klar ist","Zu viele Fragen zum Alltag stellen","Notizen machen","Wer zu früh präsentiert, verkauft am Bedarf vorbei. Notizen zeigen Interesse und helfen beim Angebot.","Bedarfsanalyse"),
+K("„Ich weiß noch gar nicht genau, was ich will. Ich schau mich nur um.“","Wie reagierst du?","Druck rausnehmen und mit einer offenen Frage den Alltag erkunden","„Dann kommen Sie wieder, wenn Sie es wissen.“","Sofort einen Kaufvertrag vorlegen","„Sehr gerne. Darf ich fragen, was Sie aktuell fahren und was Ihnen daran fehlt?“ So wird aus Umsehen ein Gespräch.","Bedarfsanalyse"),
+K("„Born oder Raval? Ich fahre allein und meistens kurz.“","Welche Gegenfrage hilft am meisten?","„Wie wichtig sind Ihnen Platz, Reichweite und Budget?“","„Möchten Sie lieber Rot oder Blau?“","„Haben Sie schon einen anderen Händler besucht?“","Der Raval ist kleiner und günstiger (ab 29.850 €), der Born größer, mit mehr Reichweite (ab 39.990 €). Die Prioritäten des Kunden entscheiden.","Bedarfsanalyse"),
+K("„Ich habe einen Firmenwagen und will einen Plug-in-Hybrid wegen der Steuer.“","Wie gehst du mit Steuerfragen um?","Grundsätze erklären, aber für die genaue Berechnung auf Steuerberater oder Arbeitgeber verweisen","Eine feste Steuerersparnis versprechen","Das Thema ignorieren","Steuerregeln ändern sich. Falsche Versprechen können teuer werden. Biete an, Unterlagen für den Steuerberater mitzugeben (z. B. Preis, CO₂-Wert, elektrische Reichweite).","Bedarfsanalyse"),
+TF("Je mehr technische Daten du dem Kunden aufzählst, desto eher kauft er.",false,"Kunden kaufen Nutzen, nicht Datenblätter. Wähle die 2–3 Punkte, die zu seinem Bedarf passen.","Bedarfsanalyse"),
+TF("Ein Kunde ohne Lademöglichkeit ist automatisch kein Elektroauto-Kunde.",false,"Erst klären: Laden beim Arbeitgeber, Schnelllader in der Nähe, Wallbox geplant? Danach ehrlich empfehlen.","Bedarfsanalyse"),
+{l:"Paare finden",q:"Ordne den Kundenwunsch dem passenden Fahrzeug zu.",p:[["Günstiger Stadtflitzer, Wallbox","Raval Plus"],["Wohnwagen 2 t","Terramar 2.0 TSI 4Drive"],["Elektro, Allrad, Anhänger","Tavascan VZ"],["Kleines Budget, Fahranfänger","SEAT Ibiza"]]},
+F("Nenne 5 Themen, die du in jeder Bedarfsanalyse klärst.","Nutzung und Fahrstrecke, Personen und Platzbedarf, Lademöglichkeit, Budget und Finanzierungsart, Zeitpunkt und aktuelles Fahrzeug (Inzahlungnahme).")
+]});
+
+T.push({id:'n',n:'Einwände & Preisverhandlung',i:'🗣️',q:[
+M("Was ist der Unterschied zwischen Einwand und Vorwand?","Ein Einwand ist ein echter Grund, ein Vorwand verdeckt den wahren Grund","Es gibt keinen","Ein Vorwand kommt immer am Ende","Einen Vorwand erkennst du daran, dass nach der Lösung sofort ein neuer Grund kommt. Dann nach dem eigentlichen Grund fragen.","Einwände"),
+M("Wie fragst du nach, wenn du einen Vorwand vermutest?","„Angenommen, wir lösen das: Gibt es sonst noch etwas, das Sie zögern lässt?“","„Das glaube ich Ihnen nicht.“","„Dann eben nicht.“","Die Bedingungsfrage holt den wahren Grund an die Oberfläche.","Einwände"),
+M("Was ist die erste Reaktion auf einen Einwand?","Zuhören, Verständnis zeigen und nachfragen","Sofort widersprechen","Das Thema wechseln","Beispiel: „Das kann ich verstehen. Was genau meinen Sie mit zu teuer?“ Erst verstehen, dann antworten.","Einwände"),
+M("Warum ist „Ja, aber …“ eine schlechte Antwort auf Einwände?","Das „aber“ entwertet die Zustimmung und wirkt wie Widerspruch","Weil es zu höflich ist","Es ist die beste Methode","Besser: „Ja, und genau deshalb …“ oder eine Rückfrage.","Einwände"),
+K("„Das ist mir zu teuer.“","Was ist die beste erste Reaktion?","„Zu teuer im Vergleich wozu?“ und den Hintergrund klären","Sofort 10 % Rabatt anbieten","„Dann ist das nicht das richtige Auto für Sie.“","Zu teuer kann heißen: über dem Budget, schlechter Vergleich oder Wert nicht verstanden. Jede Ursache braucht eine andere Antwort.","Preisgespräch"),
+K("„Beim Händler im Nachbarort ist er 2.000 € günstiger.“","Wie reagierst du professionell?","Angebot vergleichen lassen: gleiche Ausstattung, Überführung, Service und Inzahlungnahme","Den anderen Händler schlechtmachen","Sofort 2.500 € nachlassen","Oft unterscheiden sich Angebote bei Ausstattung, Überführung oder Lieferzeit. Vergleich gemeinsam durchgehen und deinen Mehrwert zeigen.","Preisgespräch"),
+M("Was bedeutet die „Sandwich-Methode“ bei der Preisnennung?","Den Preis zwischen zwei Nutzenargumenten nennen","Den Preis zweimal nennen","Erst Rabatt, dann Preis","Beispiel: „Mit dem Paket haben Sie Head-up Display und Top View Kamera. Das kostet 1.290 €. Damit parken Sie auch in engen Lücken stressfrei.“","Preisgespräch"),
+M("Wann nennst du den Preis im Verkaufsgespräch idealerweise?","Nachdem der Kunde den Nutzen des Fahrzeugs verstanden hat","Ganz am Anfang","Gar nicht, nur auf Nachfrage per Mail","Ein Preis ohne erlebten Wert wirkt immer zu hoch. Direkt gefragt: ehrlich antworten und den Nutzen erklären.","Preisgespräch"),
+M("Was ist eine Grundregel bei Zugeständnissen in der Verhandlung?","Nur gegen eine Gegenleistung, z. B. Abschluss heute oder ein Paket","Immer gleich alles geben","Nie etwas geben","„Wenn wir uns heute einig werden, kann ich Ihnen … anbieten.“ So bleibt der Rabatt ein Tauschgeschäft.","Preisgespräch"),
+M("Warum ist es besser, Zugeständnisse in kleiner werdenden Schritten zu machen?","Der Kunde merkt, dass das Ende des Spielraums erreicht ist","Weil es schneller geht","Damit der Kunde mehr verlangt","Große, gleichbleibende Schritte signalisieren: Da geht noch mehr.","Preisgespräch"),
+M("Statt Rabatt: Was kannst du oft als Mehrwert anbieten?","Zubehör, Winterräder, Wartungspaket oder Ladekabel (nach Rücksprache)","Eine Garantieverlängerung ohne Rücksprache versprechen","Nichts, nur Rabatt zählt","Mehrwert kostet das Autohaus oft weniger als Barrabatt und wirkt für den Kunden wertvoll. Spielraum immer mit der Verkaufsleitung klären.","Preisgespräch"),
+K("„Ich kaufe nur, wenn ich 15 % Rabatt bekomme.“","Was tust du?","Ruhig bleiben, Bedarf und Angebot erklären und nur im eigenen Spielraum verhandeln","Sofort zusagen","Den Kunden auslachen","Sage nichts zu, was du nicht zusagen darfst. Spielraum vorher mit der Verkaufsleitung klären und begründen, was dein Angebot wert ist.","Preisgespräch"),
+K("„Ich muss das erst mit meiner Frau besprechen.“","Wie reagierst du?","Verständnis zeigen und einen gemeinsamen Termin, z. B. mit Probefahrt, anbieten","„Das entscheidet doch eh der Mann.“","Den Kunden unter Druck setzen","Oft ist das ein echter Einwand. Ein gemeinsamer Termin bringt die zweite Person ins Gespräch.","Einwände"),
+K("„Ich warte, bis die Preise fallen.“","Wie antwortest du sachlich?","Nachfragen und erklären, dass niemand die Zukunft kennt. Kosten des Wartens zeigen (alter Wagen, Lieferzeit)","„Die Preise fallen garantiert nicht.“","„Ja, warten Sie lieber.“","Keine Prognosen versprechen. Stattdessen die eigene Situation des Kunden betrachten: Reparaturen am alten Auto, Lieferzeit, aktuelle Angebote.","Einwände"),
+K("„Elektroautos verlieren doch so schnell an Wert.“","Was ist eine gute Antwort?","Sorge ernst nehmen und Leasing als Alternative mit festem Restwert erklären","„Das stimmt überhaupt nicht.“","Das Thema wechseln","Beim Leasing trägt der Kunde das Restwertrisiko meist nicht. Zusätzlich hilft die Batteriegarantie (8 Jahre / 160.000 km, 70 %).","Einwände"),
+K("„Die Batterie ist nach ein paar Jahren kaputt.“","Welche Fakten helfen?","Hochvoltbatterie-Garantie 8 Jahre oder 160.000 km mit mindestens 70 % Leistung","„Batterien halten ewig.“","„Kann schon sein.“","Fakten aus der Preisliste schaffen Sicherheit. Ehrlich bleiben: Kapazität nimmt mit der Zeit etwas ab. Das ist normal.","Einwände"),
+M("Was ist ein Kaufsignal?","Ein Hinweis, dass der Kunde innerlich bereit ist, z. B. Fragen zur Lieferzeit oder Farbe","Wenn der Kunde auf die Uhr schaut","Wenn der Kunde schweigt","Weitere Kaufsignale: Fragen nach Finanzierung, Probe-Sitzen mit Familie, Vergleich von Details.","Abschluss"),
+M("Was ist eine Alternativfrage zum Abschluss?","„Möchten Sie ihn lieber in Grau oder in Blau?“","„Wollen Sie kaufen oder nicht?“","„Soll ich Ihnen noch ein Prospekt geben?“","Beide Antworten führen zum Abschluss. Sie passt, wenn die Kaufsignale klar sind.","Abschluss"),
+M("Was ist die Zusammenfassungstechnik?","Die wichtigsten Wünsche und Lösungen zusammenfassen und dann nach dem Abschluss fragen","Den Preis zusammenrechnen","Das Gespräch beenden","„Sie wollten Platz für den Hund, elektrisch zur Arbeit und Anhänger im Urlaub. Das bietet der Terramar e-HYBRID. Sollen wir ihn so bestellen?“","Abschluss"),
+M("Du hast nach dem Abschluss gefragt. Der Kunde schweigt. Was tust du?","Ebenfalls schweigen und ihm Zeit zum Nachdenken geben","Sofort einen Rabatt nachschieben","Das Thema wechseln","Wer zuerst redet und nachgibt, verliert oft Spielraum. Schweigen aushalten ist eine Profi-Fähigkeit.","Abschluss"),
+K("Der Kunde vergleicht Leon VZ e-HYBRID (49.620 €) und Leon VZ 2.0 TSI (50.805 €).","Er fährt täglich 40 km und kann laden. Was ist dein stärkstes Argument?","Der e-HYBRID ist günstiger und fährt den Alltag fast elektrisch","Der 2.0 TSI hat mehr PS, also immer besser","Beide sind gleich, egal","Der Kunde spart im Kauf 1.185 € und im Alltag Benzin. Wer Leistung will, bekommt im 2.0 TSI 239 kW. Die Entscheidung liegt beim Kunden.","Preisgespräch"),
+TF("Wenn der Kunde „zu teuer“ sagt, ist der Rabatt die einzige Lösung.",false,"Erst klären, was hinter dem Einwand steckt. Oft hilft ein anderes Modell, eine andere Finanzierung oder eine bessere Nutzenerklärung.","Preisgespräch"),
+TF("Ein Verkäufer darf einem Kunden Lieferzeiten fest zusagen, wenn er sie schätzt.",false,"Nur bestätigte Termine zusagen. Schätzungen klar als Schätzung kennzeichnen. Sonst gibt es später Ärger.","Abschluss"),
+F("Nenne die 4 Schritte der Einwandbehandlung.","1. Zuhören und ausreden lassen. 2. Verständnis zeigen. 3. Nachfragen, was genau dahinter steckt. 4. Antwort mit Nutzen oder Lösung und Rückfrage, ob es geklärt ist."),
+{l:"Paare finden",q:"Ordne die Abschlusstechnik dem Beispiel zu.",p:[["Alternativfrage","„Grau oder Blau?“"],["Zusammenfassung","„Sie wollten …, das bietet …“"],["Bedingungsfrage","„Angenommen, wir lösen das …?“"],["Gegenleistung","„Wenn wir heute abschließen, …“"]]}
+]});
+
+T.push({id:'l',n:'Vertrauen & Nachbetreuung',i:'❤️',q:[
+M("Was ist bei der Fahrzeugübergabe am wichtigsten?","Zeit nehmen und die wichtigsten Funktionen passend zum Kunden erklären","Schlüssel geben und verabschieden","Nur den Papierkram erledigen","Eine gute Übergabe (z. B. Full Link, Laden, Assistenzsysteme) verhindert Frust und spätere Reklamationen.","Übergabe"),
+M("Was erklärst du einem E-Auto-Kunden bei der Übergabe unbedingt?","Laden (AC/DC), Ladeziel, App und Rekuperation","Nur das Radio","Wie man den Ölstand prüft","Beim Tavascan empfiehlt Cupra z. B. 80 % als tägliches Ladeziel. Die My CUPRA App ist für CUPRA CONNECT nötig.","Übergabe"),
+M("Wann meldest du dich nach der Übergabe beim Kunden?","Nach wenigen Tagen mit einem kurzen Anruf: Alles gut? Offene Fragen?","Erst zum nächsten Kauf in 4 Jahren","Gar nicht, sonst nervt es","Der Anruf zeigt Wertschätzung und klärt kleine Fragen, bevor sie zu Ärger werden.","Nachbetreuung"),
+M("Was brauchst du, bevor du einen Kunden für Werbung kontaktierst?","Seine Einwilligung (Datenschutz/DSGVO)","Nichts","Nur seine Telefonnummer","Ohne Einwilligung keine Werbeanrufe oder Werbe-Mails. Die Einwilligung dokumentieren.","Nachbetreuung"),
+M("Wann ist der beste Moment, nach einer Empfehlung zu fragen?","Wenn der Kunde zufrieden ist, z. B. bei der Übergabe oder dem Anruf danach","Bei der ersten Begrüßung","Bei einer Reklamation","Zufriedene Kunden empfehlen gern. Sie müssen nur gefragt werden.","Empfehlung"),
+K("Der Kunde ruft verärgert an: „Das Navi geht schon wieder nicht!“","Was ist deine erste Reaktion?","Zuhören, Ärger ernst nehmen, sich bedanken und konkrete nächste Schritte vereinbaren","Sagen, dass das nicht deine Abteilung ist","Den Fehler beim Kunden suchen","Reklamationen gut lösen schafft oft mehr Bindung als ein reibungsloser Kauf. Kollegen aus Service einbinden und zurückrufen, wie versprochen.","Beschwerde"),
+K("Du hast dem Kunden einen Rückruf bis Freitag versprochen, hast aber noch keine Antwort.","Was tust du?","Trotzdem am Freitag anrufen und den Stand ehrlich sagen","Erst anrufen, wenn du eine Antwort hast","Gar nicht mehr melden","Versprechen halten ist die Basis von Vertrauen, auch wenn die Nachricht noch keine Lösung ist.","Vertrauen"),
+K("Der Kunde fragt etwas, das du nicht weißt.","Wie reagierst du?","„Das kläre ich für Sie und melde mich bis morgen.“","Eine Antwort erfinden","„Das weiß niemand.“","Ehrlichkeit wirkt kompetenter als Raten. Wichtig: wirklich bis zum genannten Termin melden.","Vertrauen"),
+K("Ein Kunde will ein Auto, das nicht zu seinem Bedarf passt (Born ohne Lademöglichkeit, 40.000 km/Jahr).","Was machst du?","Ehrlich auf die Nachteile hinweisen und eine Alternative zeigen","Verkaufen, Hauptsache Abschluss","Den Kunden abweisen","Ein enttäuschter Kunde kommt nicht wieder und erzählt es weiter. Ehrliche Beratung macht dich zum Kundenliebling.","Vertrauen"),
+M("Wie bleibst du nach dem Kauf mit dem Kunden in Kontakt?","Mit Anlässen: Servicetermin, Garantieablauf, Leasingende, Geburtstag (mit Einwilligung)","Mit täglichen Werbemails","Gar nicht","Gute Kontaktpunkte haben einen Nutzen für den Kunden. Beim Leasingende rechtzeitig (einige Monate vorher) ein neues Angebot vorbereiten.","Nachbetreuung"),
+M("Was ist ein guter Weg, Vertrauen gleich am Anfang aufzubauen?","Pünktlich sein, freundlich begrüßen, Namen merken und zuhören","Sofort viel über sich selbst erzählen","Gleich über Rabatte sprechen","Der erste Eindruck entsteht in Sekunden. Den Namen des Kunden im Gespräch zu verwenden wirkt persönlich.","Vertrauen"),
+M("Was gehört in die Kundenkartei nach einem Gespräch?","Bedarf, Interessen, nächste Schritte und vereinbarte Termine","Nur der Name","Nichts, das merkt man sich","Notizen helfen beim nächsten Kontakt: „Wie war der Urlaub mit dem Wohnwagen?“ zeigt echtes Interesse.","Nachbetreuung"),
+K("Der Kunde holt sein Auto ab und hat Kinder dabei.","Was macht die Übergabe besonders?","Die Kinder einbeziehen, z. B. ISOFIX zeigen und die Kinder auf der Rückbank Platz nehmen lassen","Die Kinder ignorieren","Die Übergabe verkürzen","Emotionale Momente bleiben in Erinnerung. Beim Terramar gibt es ISOFIX am Beifahrersitz und in der 2. Reihe.","Übergabe"),
+M("Was ist ein Kundenbindungs-Fehler?","Versprechen machen, die das Autohaus nicht halten kann","Den Kunden nach der Übergabe anrufen","Bei Fragen schnell helfen","Zu viel versprochen wird zum Bumerang: Lieferzeit, Ausstattung, Preise. Lieber vorsichtig zusagen und positiv überraschen.","Vertrauen"),
+TF("Ein Kunde, der sich beschwert, ist ein verlorener Kunde.",false,"Wenn die Beschwerde gut gelöst wird, ist der Kunde oft loyaler als vorher. Schlimmer sind Kunden, die sich gar nicht melden und einfach wechseln.","Beschwerde"),
+TF("Nach der Übergabe ist der Job des Verkäufers erledigt.",false,"Der nächste Kauf, Empfehlungen und Servicekunden entstehen nach der Übergabe.","Nachbetreuung"),
+F("Nenne 4 Anlässe, um mit Bestandskunden Kontakt zu halten.","Anruf kurz nach der Übergabe, Servicetermine, Leasing- oder Finanzierungsende, Garantieablauf, neue Modelle passend zum Bedarf (mit Einwilligung)."),
+{l:"Paare finden",q:"Ordne die Situation der Profi-Reaktion zu.",p:[["Frage, die du nicht weißt","Klären und Rückruf zusagen"],["Verärgerter Kunde","Zuhören und Lösung vereinbaren"],["Zufriedener Kunde","Nach Empfehlung fragen"],["Leasing endet bald","Rechtzeitig neues Angebot machen"]]}
+]});
+{const ord=['m','a','e','x','p','w','f','b','h','v','n','k','l'];T.sort((a,b)=>ord.indexOf(a.id)-ord.indexOf(b.id))}
+const PF=[
+{id:'pm',n:'Produktmeister',i:'🏆',d:'Du kennst jedes Modell, jede Motorisierung und die wichtigsten Ausstattungen.',t:['m','a','e','x','p','w','f']},
+{id:'bp',n:'Beratungsprofi',i:'🎯',d:'Du erkennst schnell, welches Fahrzeug wirklich zum Kunden passt.',t:['b','h']},
+{id:'as',n:'Abschlussstark',i:'🤝',d:'Du führst Einwände, Preisgespräche und Verhandlungen souverän.',t:['v','n']},
+{id:'kl',n:'Kundenliebling',i:'❤️',d:'Kunden vertrauen dir, empfehlen dich weiter und kommen wieder.',t:['k','l']}];
+const LV=['Azubi','Probefahrer','Verkaufstalent','Bronze-Verkäufer','Silber-Verkäufer','Gold-Verkäufer','Verkaufsprofi','Cupra-Champion'];
+let S={xp:0,streak:0,last:'',done:{},p:{},m:{},ex:{}};
+try{const r=localStorage.getItem('vd3');if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}
+S.m=S.m||{};S.ex=S.ex||{};S.ts=S.ts||0;
+let CL=null,UID=null,cT=null,SYNC='💾 Spielstand wird auf diesem Gerät gespeichert. Konto-Speicherung wird verbunden …';
+const DOCP=()=>'data/users/'+UID+'/spielstand';
+const setSync=t=>{SYNC=t;const e=document.getElementById('sync');if(e)e.textContent=t};
+const loc=()=>{try{localStorage.setItem('vd3',JSON.stringify(S))}catch(e){}};
+async function push(){if(!CL)return;try{await CL.doc(DOCP()).set({s:JSON.stringify(S),ts:S.ts});setSync('☁️ Spielstand in deinem Claude-Konto gespeichert')}catch(e){CL=null;setSync('💾 Nur auf diesem Gerät gespeichert (Konto-Speicherung nicht erlaubt)')}}
+const save=()=>{S.ts=Date.now();loc();if(CL){clearTimeout(cT);cT=setTimeout(push,1200)}};
+(async()=>{const to=setTimeout(()=>{if(!CL)setSync('💾 Nur auf diesem Gerät gespeichert')},12000);
+try{if(!window.claude||!claude.use)throw 0;const [db,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!u)throw 0;const id=await u.id();if(!id)throw 0;UID=id;
+const sn=await db.doc(DOCP()).get();CL=db;clearTimeout(to);
+if(sn.exists){const d=sn.data()||{};if((d.ts||0)>(S.ts||0)){try{S=Object.assign({xp:0,streak:0,last:'',done:{},p:{},m:{},ex:{},ts:0},JSON.parse(d.s))}catch(e){}loc();if(document.getElementById('sync'))home()}else if(S.ts>(d.ts||0))push();setSync('☁️ Spielstand in deinem Claude-Konto gespeichert')}
+else if(!(sn.metadata&&sn.metadata.fromCache)){if(S.ts)push();setSync('☁️ Spielstand in deinem Claude-Konto gespeichert')}
+else setSync('☁️ Mit deinem Claude-Konto verbunden')}catch(e){clearTimeout(to);if(!CL)setSync('💾 Nur auf diesem Gerät gespeichert')}})();
+const $=s=>document.querySelector(s),A=$('#app');
+const sh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const day=d=>d.toISOString().slice(0,10);
+const day0=()=>day(new Date());const sec=k=>{const p=S.p[k];return !!p&&p.c>=3&&p.d.length>=2};const val=k=>sec(k)?1:(S.p[k]&&S.p[k].c>0?.5:0);const pct=t=>Math.round(100*t.q.reduce((a,_,i)=>a+val(t.id+i),0)/t.q.length);
+const stars=p=>[10,25,50,75,100].filter(x=>p>=x).length;
+const starTxt=p=>'★'.repeat(stars(p))+'☆'.repeat(5-stars(p));
+const TT=id=>T.find(x=>x.id==id);
+const pfQ=f=>f.t.flatMap(id=>TT(id).q.map((q,i)=>({q,k:id+i,t:id})));
+const pfPct=f=>{const Q=pfQ(f);return Math.round(100*Q.reduce((a,x)=>a+val(x.k),0)/Q.length)};
+const EXN=20,PASS=85,REC=50;
+const fmt=d=>d?d.split('-').reverse().join('.'):'';
+function home(){
+const lv=Math.min(S.xp/200|0,7),tot=T.reduce((a,t)=>a+t.q.length,0),dn=T.reduce((a,t)=>a+t.q.filter((_,i)=>sec(t.id+i)).length,0),p=Math.round(100*T.reduce((a,t)=>a+t.q.reduce((b,_,i)=>b+val(t.id+i),0),0)/tot),nm=PF.filter(f=>S.m[f.id]).length;
+A.innerHTML=`<h1>Verkaufs-Denkhappen</h1><div class="mu">Cupra & SEAT · Dein Weg zum Verkaufsprofi</div>
+<div class="card"><div class="row"><div class="st"><b>🔥 ${S.streak}</b>Tage Serie</div><div class="st"><b>⚡ ${S.xp}</b>XP</div><div class="st"><b>🏅 ${nm}/4</b>Titel</div></div>
+<div style="display:flex;justify-content:space-between;margin-top:14px"><b>Level ${lv+1}: ${LV[lv]}</b><span class="mu">${S.xp%200} / 200 XP</span></div><div class="bar"><i style="width:${(S.xp%200)/2}%"></i></div></div>
+${nm==4?`<div class="card" style="text-align:center;border-color:var(--ac)"><div style="font-size:48px">👑</div><h2>Cupra-Verkaufsprofi</h2><div class="mu">Alle vier Meisterprüfungen bestanden.</div></div>`:''}
+<h2 style="margin-top:22px">Deine vier Meisterpfade</h2><div class="hint">Lerne die Themen eines Pfads, bis sie sicher sitzen. Dann bestehst du die Meisterprüfung und holst dir den Titel.</div>
+${PF.map(f=>{const q=pfPct(f),m=S.m[f.id];return `<div class="card tp" data-f="${f.id}"${m?' style="border-color:var(--ac)"':''}><div class="ic">${f.i}</div><div><b style="font-size:19px">${f.n}</b> ${m?'<span class="chip" style="background:rgba(251,191,36,.2);color:var(--ac)">Titel ✓</span>':''}<div class="hint" style="margin-top:2px">${f.d}</div><div class="bar g"><i style="width:${q}%"></i></div><span class="mu">${q} % sicher · ${m?'bestanden am '+fmt(m):(q>=REC?'Prüfung bereit':'Prüfung ab '+REC+' % empfohlen')}</span></div></div>`}).join('')}
+<div class="card"><h2>Gesamtfortschritt</h2><div style="display:flex;justify-content:space-between;align-items:end"><span style="font-size:34px;font-weight:800">${p} %</span><span>${dn} von ${tot} Häppchen sicher</span></div><div class="bar g"><i style="width:${p}%"></i></div></div>
+<p class="hint" id="sync">${SYNC}</p><p class="hint">Fahrzeugdaten aus den Cupra- und SEAT-Preislisten (Stand Herbst 2026). Änderungen vorbehalten: Vor dem Kundengespräch mit der aktuellen Preisliste abgleichen.</p>`;
+A.querySelectorAll('[data-f]').forEach(e=>e.onclick=()=>path(e.dataset.f));window.scrollTo(0,0)}
+function path(id){const f=PF.find(x=>x.id==id),q=pfPct(f),m=S.m[id],ex=S.ex[id],n=pfQ(f).length;
+A.innerHTML=`<button class="back" id="bk">‹ Meisterpfade</button><h1>${f.i} ${f.n}</h1><div class="mu">${f.d}</div>
+<div class="card"><h2>Meisterprüfung</h2><div>${EXN} gemischte Fragen aus allen Themen des Pfads. Keine zweite Chance, keine Erklärung während der Prüfung, Zeitlimit pro Frage. Bestanden ab <b>${PASS} %</b>.</div>
+<div class="bar g"><i style="width:${q}%"></i></div><span class="mu">${q} % des Pfads sicher (empfohlen ab ${REC} %)</span>
+${ex?`<div class="hint">Bestes Ergebnis: ${ex} %</div>`:''}${m?`<div class="chip" style="margin-top:10px;background:rgba(251,191,36,.2);color:var(--ac)">🏅 Titel „${f.n}“ seit ${fmt(m)}</div>`:''}
+<button class="btn" id="ex">${m?'Prüfung wiederholen':'Prüfung starten'}</button></div>
+<h2 style="margin-top:22px">Themen in diesem Pfad</h2>
+${f.t.map(TT).map(t=>`<div class="card tp" data-t="${t.id}"><div class="ic">${t.i}</div><div><b style="font-size:19px">${t.n}</b><div class="bar g"><i style="width:${pct(t)}%"></i></div><span class="stars">${starTxt(pct(t))}</span> <span class="mu">${t.q.length} Häppchen</span></div></div>`).join('')}
+<button class="btn s" id="mx">Gemischte Übungsrunde (alle Themen des Pfads)</button>`;
+$('#bk').onclick=home;$('#ex').onclick=()=>exam(f);
+$('#mx').onclick=()=>run(pfQ(f),{name:f.n,back:()=>path(id)});
+A.querySelectorAll('[data-t]').forEach(e=>e.onclick=()=>topic(e.dataset.t,id));window.scrollTo(0,0)}
+function topic(id,fid){const t=TT(id),back=()=>fid?path(fid):home();
+A.innerHTML=`<button class="back" id="bk">‹ Zurück</button><h1>${t.i} ${t.n}</h1>
+<div class="card" style="text-align:center"><div style="font-size:64px;font-weight:800;color:var(--bl)">${t.q.length}</div>Häppchen im Thema · 12 pro Runde<button class="btn" id="go">Runde starten</button></div>
+<div class="card"><h2>Fortschritt</h2><b>${pct(t)} % geschafft</b> <span class="stars">${starTxt(pct(t))}</span><div class="bar g"><i style="width:${pct(t)}%"></i></div><div class="hint">Sicher = 3× im ersten Versuch richtig, an mindestens 2 verschiedenen Tagen. Ein Fehler setzt zurück. Halb gewusst zählt halb.</div></div>`;
+$('#bk').onclick=back;$('#go').onclick=()=>run(t.q.map((q,i)=>({q,k:t.id+i})),{name:t.n,back:()=>topic(id,fid),again:()=>topic(id,fid)});window.scrollTo(0,0)}
+function exam(f){const all=sh(pfQ(f).filter(x=>!x.q.fl)),per={},Q=[];
+for(const x of all){if(Q.length>=EXN)break;if((per[x.t]||0)<Math.ceil(EXN/f.t.length)+2){per[x.t]=(per[x.t]||0)+1;Q.push(x)}}
+for(const x of all){if(Q.length>=EXN)break;if(!Q.includes(x))Q.push(x)}
+run(sh(Q),{name:f.n,exam:f,back:()=>path(f.id)})}
+function run(items,o){
+const EX=!!o.exam;let Q=EX?items:sh(items).sort((a,b)=>sec(a.k)-sec(b.k)).slice(0,12),i=0,first=0,retry=false,wrong=[],xpg=0,tm=null,log=[];const tot=Q.length;
+const stop=()=>{if(tm){clearInterval(tm);tm=null}};
+function show(){stop();
+if(i>=Q.length){if(!EX&&wrong.length&&!retry){retry=true;Q=wrong;wrong=[];i=0;return show()}return end()}
+const {q,k}=Q[i];
+const head=`<div class="top"><button class="x" id="cl">✕</button><div class="bar" style="flex:1"><i style="width:${Math.min(100,(retry?tot:i)/tot*100)}%;background:var(--ac)"></i></div><b>${retry?'Nochmal':(i+1)+'/'+Q.length}</b></div>${EX?`<div class="hint" style="margin-top:8px">🎓 Meisterprüfung ${o.name} · <span id="tmr"></span></div>`:''}`;
+A.innerHTML=head+`<div class="card"><div class="qh"><span class="chip">${q.l}</span>${pic(q)}</div><h2 style="margin-top:6px">${q.q}</h2>${q.c?`<div class="ctx">${q.c}</div>`:''}<div id="ar"></div></div><div id="fb"></div>`;
+$('#cl').onclick=()=>{stop();o.back()};let done=false;
+const fin=(ok,msg)=>{if(done)return;done=true;stop();const td=day0();
+if(ok){if(!retry){const p=S.p[k]||(S.p[k]={c:0,d:[]});p.c++;if(!p.d.includes(td))p.d.push(td);first++}const g=retry?0:(EX?15:10);S.xp+=g;xpg+=g}else{if(!retry)S.p[k]={c:0,d:[]};wrong.push(Q[i])}save();
+if(EX){log.push({q,ok});i++;return show()}
+$('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h2>${ok?'Richtig!':'Noch nicht.'}</h2>${msg||''}${ok?'':'<div class="hint">Du übst es gleich noch einmal.</div>'}<button class="btn" id="nx">Weiter</button></div>`;$('#nx').onclick=()=>{i++;show()};$('#nx').scrollIntoView({block:'center'})};
+if(EX){let s=q.p?75:q.fl?30:q.c?50:40;const up=()=>{const e=$('#tmr');if(e)e.textContent='⏱ '+s+' s'};up();tm=setInterval(()=>{s--;up();if(s<=0){A.querySelectorAll('#ar button').forEach(b=>b.disabled=true);fin(false)}},1000)}
+if(q.p){const L=q.p.map(x=>x[0]),R=sh(q.p.map(x=>x[1]));let sel=null,err=0,m=0;
+$('#ar').innerHTML=`<div class="hint">Tippe links und dann rechts.</div><div class="pg" style="margin-top:10px"><div>${L.map((x,j)=>`<button class="p" style="width:100%;margin-bottom:10px" data-l="${j}">${x}</button>`).join('')}</div><div>${R.map((x,j)=>`<button class="p" style="width:100%;margin-bottom:10px" data-r="${j}">${x}</button>`).join('')}</div></div>`;
+$('#ar').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{if(b.classList.contains('done'))return;$('#ar').querySelectorAll('[data-l]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=+b.dataset.l});
+$('#ar').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{if(sel===null||b.classList.contains('done'))return;const lb=$('#ar').querySelector(`[data-l="${sel}"]`);
+if(q.p[sel][1]===R[+b.dataset.r]){lb.className='p ok done';b.className='p ok done';sel=null;if(++m==q.p.length)fin(err==0,err?'Das waren ein paar Fehlversuche. Übe die Paare gleich noch einmal.':'')}else{err++;b.classList.add('no');setTimeout(()=>b.classList.remove('no'),500);if(EX&&err>=2)fin(false)}})}
+else if(q.tf!==undefined){$('#ar').innerHTML='<button class="o" data-v="1">Richtig</button><button class="o" data-v="0">Falsch</button>';$('#ar').querySelectorAll('.o').forEach(b=>b.onclick=()=>{const v=b.dataset.v=='1',ok=v===q.tf;$('#ar').querySelectorAll('.o').forEach(y=>{y.disabled=true;if((y.dataset.v=='1')===q.tf)y.classList.add('ok')});if(!ok)b.classList.add('no');fin(ok,(ok?'':'<b>Die Aussage ist '+(q.tf?'richtig':'falsch')+'.</b><br>')+q.e)})}
+else if(q.fl){$('#ar').innerHTML='<button class="btn" id="rv">Aufdecken</button>';$('#rv').onclick=()=>{$('#ar').innerHTML='<div class="ctx"><b>'+q.a+'</b></div><div class="hint">Ehrlich: Wie lief es?</div><div class="row" style="margin-top:8px"><button class="o" data-g="1" style="margin:0">Gewusst</button><button class="o" data-g="0" style="margin:0">Halb</button><button class="o" data-g="0" style="margin:0">Nicht</button></div>';$('#ar').querySelectorAll('.o').forEach(b=>b.onclick=()=>{fin(b.dataset.g=='1','<b>'+q.a+'</b>')})}}
+else{const op=sh(q.o.map((x,j)=>({x,ok:j==0})));$('#ar').innerHTML=op.map((x,j)=>`<button class="o" data-j="${j}">${x.x}</button>`).join('');
+$('#ar').querySelectorAll('.o').forEach(b=>b.onclick=()=>{const x=op[+b.dataset.j];$('#ar').querySelectorAll('.o').forEach((y,j)=>{y.disabled=true;if(op[j].ok)y.classList.add('ok')});if(!x.ok)b.classList.add('no');fin(x.ok,x.ok?q.e:'<b>Richtig wäre: '+q.o[0]+'</b><br>'+q.e)})}}
+const ans=q=>q.p?q.p.map(x=>x[0]+' → '+x[1]).join(' · '):q.fl?q.a:q.tf!==undefined?'Die Aussage ist '+(q.tf?'richtig':'falsch')+'.':q.o[0];
+function end(){stop();const p=Math.round(100*first/tot),td=day0();
+if(p>=60&&S.last!==td){const y=new Date();y.setDate(y.getDate()-1);S.streak=S.last===day(y)?S.streak+1:1;S.last=td}
+if(EX){const f=o.exam,pass=p>=PASS,nw=pass&&!S.m[f.id];S.ex[f.id]=Math.max(S.ex[f.id]||0,p);if(pass&&!S.m[f.id])S.m[f.id]=td;save();
+const wr=log.filter(x=>!x.ok);
+A.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:60px">${pass?'🏅':'📚'}</div><h2>${pass?(nw?'Titel erreicht: '+f.n:'Bestanden!'):'Noch nicht bestanden'}</h2><p style="font-size:34px;font-weight:800;margin:6px 0">${p} %</p><p>${first} von ${tot} richtig · nötig ${PASS} % · +${xpg} XP</p><div class="hint">${pass?f.d:'Übe die Themen weiter, vor allem die unten. Du kannst die Prüfung jederzeit wiederholen.'}</div><button class="btn" id="a1">Zum Pfad</button><button class="btn s" id="a2">Zu den Meisterpfaden</button></div>
+${wr.length?`<div class="card"><h2>Das solltest du noch üben</h2>${wr.map(x=>`<div class="ctx"><b>${x.q.q}</b>${x.q.c?'<div class="hint">'+x.q.c+'</div>':''}<div style="margin-top:6px;color:var(--okl)">${ans(x.q)}</div>${x.q.e?'<div class="hint" style="margin-top:4px">'+x.q.e+'</div>':''}</div>`).join('')}</div>`:''}`;
+$('#a1').onclick=()=>path(f.id);$('#a2').onclick=home;window.scrollTo(0,0);return}
+save();
+A.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:60px">${p>=60?'🎉':'💪'}</div><h2>Runde geschafft</h2><p>${first} von ${tot} gleich richtig · +${xpg} XP</p><button class="btn" id="a1">Nochmal</button><button class="btn s" id="a2">Zurück</button></div>`;
+if(xpg>0)confetti();$('#a1').onclick=()=>run(items,o);$('#a2').onclick=o.again||o.back;window.scrollTo(0,0)}
+show();window.scrollTo(0,0)}
+const CAR='<path d="M4 32v-7l10-3 8-8h18l11 8 9 3v7z"/><path class="f" d="M24 17l-4 5h12v-5zM35 17v5h11l-6-5z" opacity=".6"/><circle class="w" cx="17" cy="34" r="5"/><circle class="w" cx="47" cy="34" r="5"/>';
+const PIC={
+trunk:'<path d="M10 32v-7l8-2 8-8h18l12 8 4 2v7z"/><path d="M10 24L4 10l10-2"/><rect class="f" x="11" y="24" width="10" height="8" rx="1.5"/><path class="a" d="M14 24v-2h4v2"/><circle class="w" cx="20" cy="34" r="5"/><circle class="w" cx="48" cy="34" r="5"/>',
+trailer:'<rect x="3" y="14" width="22" height="16" rx="2"/><path d="M25 28h6"/><circle class="w" cx="14" cy="33" r="4"/><path d="M31 32v-7l7-2 5-6h12l6 6v9z"/><circle class="w" cx="39" cy="33" r="4"/><circle class="w" cx="55" cy="33" r="4"/>',
+tag:'<path d="M8 24L26 6h18v18L26 42z"/><circle cx="37" cy="13" r="3"/><text x="21" y="31">€</text>',
+shield:'<path d="M32 5l18 6v12c0 11-8 17-18 21C22 40 14 34 14 23V11z"/><path class="a" d="M24 24l6 6 11-12"/>',
+factory:'<path d="M6 42V22l12 7v-7l12 7v-7l12 7V8h8v34z"/><path d="M3 42h58"/><rect class="f" x="11" y="33" width="6" height="5"/><rect class="f" x="23" y="33" width="6" height="5"/><rect class="f" x="35" y="33" width="6" height="5"/>',
+range:'<path d="M14 44l10-30M42 44L34 14M28 42v-5M28 31v-4M28 22v-3"/><path class="f" d="M50 4a7 7 0 0 1 7 7c0 6-7 12-7 12s-7-6-7-12a7 7 0 0 1 7-7z"/>',
+plug:'<rect x="8" y="6" width="24" height="36" rx="3"/><path class="f" d="M22 11l-7 12h5l-2 10 8-13h-5z"/><path d="M32 22h6a4 4 0 0 1 4 4v8a4 4 0 0 0 8 0V20"/><path d="M46 14v6h8v-6"/>',
+battery:'<rect x="6" y="12" width="46" height="24" rx="4"/><path d="M52 19h5v10h-5"/><rect class="f" x="11" y="17" width="9" height="14" rx="1.5"/><rect class="f" x="23" y="17" width="9" height="14" rx="1.5"/><rect class="f" x="35" y="17" width="9" height="14" rx="1.5" opacity=".35"/>',
+wheel:'<circle cx="32" cy="24" r="19"/><circle cx="32" cy="24" r="11"/><circle class="f" cx="32" cy="24" r="3"/><path d="M32 13v8M32 27v8M21 24h8M35 24h8"/>',
+pump:'<rect x="10" y="8" width="22" height="34" rx="3"/><rect class="f" x="14" y="12" width="14" height="9" rx="1.5"/><path d="M32 18h6a4 4 0 0 1 4 4v12a3 3 0 0 0 6 0V16l-6-6"/><path d="M6 42h30"/>',
+gauge:'<path d="M10 36a22 22 0 1 1 44 0"/><path class="a" d="M32 36l12-14"/><circle class="s" cx="32" cy="36" r="3"/><path d="M16 22l3 2M32 14v4M48 22l-3 2"/>',
+screen:'<rect x="6" y="8" width="52" height="30" rx="4"/><rect class="f" x="12" y="14" width="18" height="18" rx="2"/><path d="M36 17h16M36 24h12M36 31h14M24 44h16"/>',
+ruler:'<path class="a" d="M4 7h56M4 3v8M60 3v8"/>'+CAR,
+talk:'<path d="M6 8h30a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H20l-8 7v-7H6a4 4 0 0 1-4-4V12a4 4 0 0 1 4-4z"/><path class="f" d="M46 18h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4h-2v6l-6-6h-4a4 4 0 0 1-4-4V22a4 4 0 0 1 4-4z"/><path d="M12 18h18M12 23h12"/>',
+book:'<path d="M32 12c-6-4-14-5-24-4v30c10-1 18 0 24 4 6-4 14-5 24-4V8c-10-1-18 0-24 4zM32 12v30"/><path class="a" d="M14 16h10M14 22h10M40 16h10M40 22h10"/>',
+car:CAR};
+const PR=[[/Kofferraum|Gepäck|Cargo|Zuladung/,'trunk'],[/Anhäng|Wohnwagen|Stützlast|ziehen/,'trailer'],[/€|kostet|Preis(?!liste)|Rabatt|teuer|günstig|Rate\b|Finanz|Leasing/,'tag'],[/Garantie|Gewährleistung/,'shield'],[/Werk\b|Werk |gebaut|entsteht|Martorell|Zwickau|Györ|Anhui/,'factory'],[/Reichweite|Wie weit|weit fährt/,'range'],[/Lad[ez]|lädt|laden\b|DC|Wallbox|Steckdose|CCS|V2L|SoC|Stecker/,'plug'],[/Batterie|Akku|kWh|LFP|NMC/,'battery'],[/Felge|Reifen|Räder|Brems/,'wheel'],[/Verbrauch|verbraucht|Tank|l\/100|Benzin|Diesel|ROZ|CO₂|CO2/,'pump'],[/PS\b|kW|beschleunig|km\/h|Leistung|Motor|Drehmoment|schnell|Antrieb|Allrad|4Drive|Getriebe|DSG|Schalt/,'gauge'],[/Display|Navi|Sound|Sennheiser|Lautsprecher|USB|Cockpit|Infotainment|CONNECT|App\b|Licht|LED|Kamera|Assist/,'screen'],[/Länge|lang ist|Radstand|mm\b/,'ruler'],];
+const pic=q=>{const s=q.q+' '+(q.c||'')+' '+q.l;const r=PR.find(x=>x[0].test(s));if(!r)return '';return `<svg class="qi" viewBox="0 0 64 48" aria-hidden="true">${PIC[r[1]]}</svg>`};
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=document.createElement('div');c.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:8;overflow:hidden';const C=['#fbbf24','#f59e0b','#7c5cff','#38bdf8','#6ee7b7','#fca5a5'];for(let j=0;j<90;j++){const s=document.createElement('i'),w=6+Math.random()*6;s.style.cssText=`position:absolute;top:-20px;left:${Math.random()*100}%;width:${w}px;height:${w*.45}px;background:${C[j%C.length]};border-radius:2px`;c.appendChild(s);s.animate([{transform:'translate(0,0) rotate(0deg)'},{transform:`translate(${(Math.random()-.5)*200}px,${innerHeight+40}px) rotate(${Math.random()*720-360}deg)`}],{duration:1800+Math.random()*1600,delay:Math.random()*400,easing:'cubic-bezier(.25,.6,.4,1)',fill:'forwards'})}document.body.appendChild(c);setTimeout(()=>c.remove(),4200)}
+function help(){const d=document.createElement('div');d.className='md';d.innerHTML=`<div class="card"><h2>So wirst du zum Profi</h2><ul style="padding-left:20px"><li><b>Vier Meisterpfade.</b> 🏆 Produktmeister, 🎯 Beratungsprofi, 🤝 Abschlussstark, ❤️ Kundenliebling. Jeder Pfad hat eigene Themen.</li><li><b>Sicher.</b> Ein Häppchen ist erst sicher, wenn du es 3-mal im ersten Versuch richtig hast, an mindestens 2 verschiedenen Tagen. Ein Fehler setzt es zurück.</li><li><b>Meisterprüfung.</b> 20 gemischte Fragen, Zeitlimit, keine zweite Chance. Ab ${PASS} % bekommst du den Titel. Empfohlen, wenn ${REC} % des Pfads sicher sind.</li><li><b>Cupra-Verkaufsprofi.</b> Wer alle vier Titel hat, ist am Ziel.</li><li><b>Fehler sind erlaubt.</b> In normalen Runden kommen falsche Fragen am Ende noch einmal.</li><li><b>Serie und XP.</b> Eine Runde mit mindestens 60 % zählt für den Tag. 10 XP pro richtiger Antwort, in der Prüfung 15 XP.</li><li><b>Speichern.</b> Dein Spielstand wird automatisch in deinem Claude-Konto gespeichert, wenn du die App angemeldet öffnest. So bleibt er auch nach dem Schließen und auf anderen Geräten erhalten. Unten auf der Startseite siehst du, wo gespeichert wird.</li><li><b>Zahlen prüfen.</b> Die Daten stammen aus Herstellerpreislisten (Herbst 2026). Vor dem Kundengespräch mit der aktuellen Preisliste abgleichen.</li></ul><button class="btn s" id="hx">Schließen</button></div>`;document.body.appendChild(d);$('#hx').onclick=()=>d.remove()}
+$('#n1').onclick=home;$('#n2').onclick=help;
+$('#n3').onclick=()=>{const r=document.documentElement,l=r.dataset.theme?r.dataset.theme=='light':!matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=l?'dark':'light';$('#n3').innerHTML=l?'☀️<br>Hell':'🌙<br>Dunkel'};
+home();
+{const sp=$('#spl');const hide=()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),600)};sp.onclick=hide;setTimeout(hide,2300)}
+</script>
+</body>
+</html>
+
+</body></html>
